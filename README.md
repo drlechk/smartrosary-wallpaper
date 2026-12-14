@@ -35,6 +35,6 @@ python3 -m json.tool img-448x368-png/factory.json
 
 Also verify that each manifest URL points to a committed PNG file.
 
-## License
+## License and credits
 
-This repository is licensed under the PolyForm Noncommercial License 1.0.0. See `LICENSE`.
+Credit **SmartRosary and its contributors**. Noncommercial forks and changes are permitted with attribution. See [LICENSE](LICENSE) and [third-party credits and dependencies](README-LICENSES.md).

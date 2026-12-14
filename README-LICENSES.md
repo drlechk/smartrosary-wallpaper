@@ -1,0 +1,10 @@
+# Credits and dependencies
+
+Credit **SmartRosary and its contributors** when using this project.
+The [SmartRosary Noncommercial Attribution License 1.0](LICENSE) permits noncommercial use, forks, modification and sharing with attribution. Keep the notices and mark changes. Commercial use is prohibited.
+
+## Components and external services
+
+PNG wallpapers and manifests have no runtime package dependencies. The rights of the original artists, photographers and institutions in supplied images and emblems are reserved. A complete image-by-image provenance record is not available here.
+
+The project license applies only to original material for which the contributors can grant rights. Third-party components, embedded art, fonts, model outputs and separately licensed files retain their original terms. This inventory does not grant rights to them.
