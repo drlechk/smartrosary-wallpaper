@@ -1,9 +1,16 @@
 {
   "files": [
     "fatima.png",
-    "pmkdus.png",
-    "czestochowa.png",
     "jezus.png",
-    "guadalupe.png"
+    "guadalupe.png",
+    "czestochowa.png",
+    "medjugorje.png"
+  ],
+  "graphic": [
+    "graphic/fatima.png",
+    "graphic/jezus.png",
+    "graphic/guadalupe.png",
+    "graphic/czestochowa.png",
+    "graphic/medjugorje.png"
   ]
 }

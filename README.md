@@ -23,7 +23,7 @@ The current manifest groups presets by display size:
 - `368x448` for the ESP32-S3 Touch AMOLED 1.8 portrait target.
 - `448x368` for the ESP32-S3 Touch AMOLED 1.8 landscape target.
 
-Each factory.json sets the initial device order. Fátima comes first. The 240 px device has five slots, so Medjugorje is available separately in the catalog. The painted collection includes the original PMK Düsseldorf emblem on a new background.
+Each `factory.json` lists the five painted USB defaults in `files` and the matching illustrations in `graphic`. All resolutions use the same order: Fátima, Divine Mercy, Guadalupe, Częstochowa and Medjugorje. The catalog pairs each painted ID with its `-graphic` variant. PMK Düsseldorf is a separate preset featuring the Madonna and Child adapted from the parish emblem.
 
 For updated artwork, use the first ten hexadecimal digits of the PNG SHA-256 digest as the v query parameter in the catalog URL. This refreshes previously cached presets in the companion app. Strip the query when checking local file paths. Keep plain filenames in factory.json.
 

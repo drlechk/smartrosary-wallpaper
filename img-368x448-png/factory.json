@@ -2,10 +2,15 @@
   "files": [
     "fatima.png",
     "jezus.png",
-    "czestochowa.png",
     "guadalupe.png",
-    "medjugorje.png",
-    "pmkdus.png",
-    "uczniowie-misjonarze.png"
+    "czestochowa.png",
+    "medjugorje.png"
+  ],
+  "graphic": [
+    "graphic/fatima.png",
+    "graphic/jezus.png",
+    "graphic/guadalupe.png",
+    "graphic/czestochowa.png",
+    "graphic/medjugorje.png"
   ]
 }
