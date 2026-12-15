@@ -10,7 +10,7 @@
     { "id": "guadalupe-graphic", "label": "Matka Boska z Guadalupe · grafika", "url": "img-240-png/graphic/guadalupe.png?v=39d4c31299" },
     { "id": "czestochowa-graphic", "label": "Matka Boska Częstochowska · grafika", "url": "img-240-png/graphic/czestochowa.png?v=c741535fb0" },
     { "id": "medjugorje-graphic", "label": "Matka Boska z Medjugorje · grafika", "url": "img-240-png/graphic/medjugorje.png?v=3e76fb49a8" },
-    { "id": "pmkdus", "label": "PMK Düsseldorf", "url": "img-240-png/pmkdus.png?v=cace1264b8" },
+    { "id": "pmkdus", "label": "PMK Düsseldorf", "url": "img-240-png/pmkdus.png?v=4b49be15c5" },
     { "id": "zywyrozaniec", "label": "Żywy Różaniec", "url": "img-240-png/zywyrozaniec.png" },
     { "id": "uczniowie-misjonarze", "label": "Uczniowie Misjonarze", "url": "img-240-png/uczniowie-misjonarze.png" }
   ],
@@ -25,7 +25,7 @@
     { "id": "guadalupe-graphic", "label": "Matka Boska z Guadalupe · grafika", "url": "img-466-png/graphic/guadalupe.png?v=9d5ad8c84c" },
     { "id": "czestochowa-graphic", "label": "Matka Boska Częstochowska · grafika", "url": "img-466-png/graphic/czestochowa.png?v=8bd865a591" },
     { "id": "medjugorje-graphic", "label": "Matka Boska z Medjugorje · grafika", "url": "img-466-png/graphic/medjugorje.png?v=892da170e8" },
-    { "id": "pmkdus", "label": "PMK Düsseldorf", "url": "img-466-png/pmkdus.png?v=e79bbfd73c" },
+    { "id": "pmkdus", "label": "PMK Düsseldorf", "url": "img-466-png/pmkdus.png?v=8062d6e102" },
     { "id": "uczniowie-misjonarze", "label": "Uczniowie Misjonarze", "url": "img-466-png/uczniowie-misjonarze.png" }
   ],
   "368x448": [
@@ -39,7 +39,7 @@
     { "id": "guadalupe-graphic", "label": "Matka Boska z Guadalupe · grafika", "url": "img-368x448-png/graphic/guadalupe.png?v=b9fe897ca9" },
     { "id": "czestochowa-graphic", "label": "Matka Boska Częstochowska · grafika", "url": "img-368x448-png/graphic/czestochowa.png?v=9889aa2c03" },
     { "id": "medjugorje-graphic", "label": "Matka Boska z Medjugorje · grafika", "url": "img-368x448-png/graphic/medjugorje.png?v=97189f96a8" },
-    { "id": "pmkdus", "label": "PMK Düsseldorf", "url": "img-368x448-png/pmkdus.png?v=ec4c871488" },
+    { "id": "pmkdus", "label": "PMK Düsseldorf", "url": "img-368x448-png/pmkdus.png?v=73d1c97eed" },
     { "id": "uczniowie-misjonarze", "label": "Uczniowie Misjonarze", "url": "img-368x448-png/uczniowie-misjonarze.png" }
   ],
   "448x368": [
@@ -53,7 +53,7 @@
     { "id": "guadalupe-graphic", "label": "Matka Boska z Guadalupe · grafika", "url": "img-448x368-png/graphic/guadalupe.png?v=c6396962bb" },
     { "id": "czestochowa-graphic", "label": "Matka Boska Częstochowska · grafika", "url": "img-448x368-png/graphic/czestochowa.png?v=848dc05699" },
     { "id": "medjugorje-graphic", "label": "Matka Boska z Medjugorje · grafika", "url": "img-448x368-png/graphic/medjugorje.png?v=5455863a76" },
-    { "id": "pmkdus", "label": "PMK Düsseldorf", "url": "img-448x368-png/pmkdus.png?v=18631b15b6" },
+    { "id": "pmkdus", "label": "PMK Düsseldorf", "url": "img-448x368-png/pmkdus.png?v=2bcea54553" },
     { "id": "uczniowie-misjonarze", "label": "Uczniowie Misjonarze", "url": "img-448x368-png/uczniowie-misjonarze.png" }
   ]
 }
