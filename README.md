@@ -2,6 +2,8 @@
 
 Wallpaper image source repository for SmartRosary device and app surfaces. It stores preset PNG files and manifests for 240 px, 466 px, 368 x 448 px, and 448 x 368 px device display variants.
 
+☕ Enjoying Smart Rosary? [Buy me a coffee](https://buymeacoffee.com/drlechk) to support the project.
+
 ## What is in this repository
 
 - `manifest.json` - top-level preset manifest grouped by display size.
