@@ -23,7 +23,7 @@ The current manifest groups presets by display size:
 - `368x448` for the ESP32-S3 Touch AMOLED 1.8 portrait target.
 - `448x368` for the ESP32-S3 Touch AMOLED 1.8 landscape target.
 
-Each `factory.json` lists the painted USB defaults in `files` and the matching illustrations in `graphic`. Every size starts with Fátima, Divine Mercy, Guadalupe, Częstochowa and Medjugorje. The 240 px set ends there. The three AMOLED sets add Joyful, Luminous, Sorrowful and Glorious, in that order. This leaves one of ten slots free. The catalog pairs each painted ID with its `-graphic` variant. PMK Düsseldorf is a separate preset showing the complete Madonna and Child banner with the white eagle and flags. The circular backing and church outline are omitted.
+Each `factory.json` lists the painted USB defaults in `files` and the matching illustrations in `graphic`. Every size starts with Fátima, Divine Mercy, Guadalupe, Częstochowa and Medjugorje. The 240 px set ends there. The three AMOLED sets add Joyful, Luminous, Sorrowful and Glorious, in that order. This leaves one of ten slots free. The catalog pairs each painted ID with its `-graphic` variant. PMK Düsseldorf is a separate preset with the enlarged parish banner and an illustration of St. Maria in den Benden, Düsseldorf.
 
 For updated artwork, use the first ten hexadecimal digits of the PNG SHA-256 digest as the v query parameter in the catalog URL. This refreshes previously cached presets in the companion app. Strip the query when checking local file paths. Keep plain filenames in factory.json.
 
@@ -47,7 +47,9 @@ Credit **SmartRosary and its contributors**. Noncommercial forks and changes are
 
 ## Gallery
 
-Each display catalog includes painted and graphic versions of 23 Marian sites, Divine Mercy, four mystery groups and 24 saints. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The modern portraits include Carlo Acutis, John Paul II, Faustina Kowalska, Bernadette Soubirous, Thérèse of Lisieux, John Bosco, Padre Pio, Teresa of Calcutta and Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The original Marian collection includes Fátima, Guadalupe, Częstochowa, Međugorje, Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
+See [Originals](Originals/README.md) for the full-resolution sheets and checksums. The catalog includes the optional `category` (`mary` or `saints`), short `name` and language-specific `names` fields. Saint names include the localized title. The original `label` remains available to older clients.
+
+Each display catalog includes painted and graphic versions of 55 Marian sites, Divine Mercy, four mystery groups and 55 saints. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The modern portraits include St. Carlo Acutis, St. John Paul II, St. Faustina Kowalska, St. Bernadette Soubirous, St. Thérèse of Lisieux, St. John Bosco, St. Padre Pio, St. Teresa of Calcutta and St. Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The original Marian collection includes Fátima, Guadalupe, Częstochowa, Međugorje, Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
 
 
 ### Marian sites around the world
@@ -72,24 +74,97 @@ The Mary filter includes these 15 additional destinations. Use the base ID for t
 | `sydney` | Sydney | Australia | Maryja Wspomożycielka Wiernych z Sydney |
 | `zaragoza` | Zaragoza | Spain | Matka Boża z Pilar w Saragossie |
 
+### Further pilgrimage destinations
+
+| ID | Place | Country |
+| --- | --- | --- |
+| `akita` | Akita | Japan |
+| `sheshan` | Sheshan | China |
+| `loreto` | Loreto | Italy |
+| `pompeii` | Pompei | Italy |
+| `syracuse` | Siracusa | Italy |
+| `mariazell` | Mariazell | Austria |
+| `einsiedeln` | Einsiedeln | Switzerland |
+| `altoet` | Altötting | Germany |
+| `banneux` | Banneux | Belgium |
+| `beauraing` | Beauraing | Belgium |
+| `pontmain` | Pontmain | France |
+| `paris` | Rue du Bac · Paris | France |
+| `lepuy` | Le Puy-en-Velay | France |
+| `rocamadour` | Rocamadour | France |
+| `vilnius` | Vilnius · Aušros Vartai | Lithuania |
+| `siluva` | Šiluva | Lithuania |
+| `mariabist` | Marija Bistrica | Croatia |
+| `zarvany` | Zarvanytsia | Ukraine |
+| `levoca` | Levoča | Slovakia |
+| `kalwaria` | Kalwaria Zebrzydowska | Poland |
+| `nazareth` | Nazareth | Israel |
+| `carmel` | Mount Carmel · Haifa | Israel |
+| `zeitoun` | Zeitoun | Egypt |
+| `yama` | Yamoussoukro | Côte d’Ivoire |
+| `kiwamir` | Kiwamirembe | Uganda |
+| `meryemana` | Meryem Ana Evi | Türkiye |
+| `chiquin` | Chiquinquirá | Colombia |
+| `lajas` | Las Lajas | Colombia |
+| `copacabana` | Copacabana | Bolivia |
+| `cartago` | Cartago | Costa Rica |
+| `quebec` | Cap-de-la-Madeleine | Canada |
+| `champion` | Champion · Wisconsin | United States |
+
+### Additional saints
+
+| ID | English | Polish |
+| --- | --- | --- |
+| `aquinas` | St. Thomas Aquinas | św. Tomasz z Akwinu |
+| `dominic` | St. Dominic | św. Dominik Guzmán |
+| `albertus` | St. Albert the Great | św. Albert Wielki |
+| `hildegard` | St. Hildegard of Bingen | św. Hildegarda z Bingen |
+| `joan` | St. Joan of Arc | św. Joanna d’Arc |
+| `ignatius` | St. Ignatius of Loyola | św. Ignacy Loyola |
+| `vianney` | St. John Vianney | św. Jan Maria Vianney |
+| `gemma` | St. Gemma Galgani | św. Gemma Galgani |
+| `gabriel` | St. Gabriel of Our Lady of Sorrows | św. Gabriel od Matki Bożej Bolesnej |
+| `neumann` | St. John Neumann | św. Jan Nepomucen Neumann |
+| `cabrini` | St. Frances Xavier Cabrini | św. Franciszka Ksawera Cabrini |
+| `seton` | St. Elizabeth Ann Seton | św. Elżbieta Anna Seton |
+| `stein` | St. Edith Stein | św. Edyta Stein |
+| `chmiel` | St. Brother Albert Chmielowski | św. Brat Albert Chmielowski |
+| `raphael` | St. Raphael Kalinowski | św. Rafał Kalinowski |
+| `bakhita` | St. Josephine Bakhita | św. Józefina Bakhita |
+| `lwanga` | St. Charles Lwanga | św. Karol Lwanga |
+| `porres` | St. Martin de Porres | św. Marcin de Porres |
+| `charbel` | St. Charbel Makhlouf | św. Charbel Makhlouf |
+| `couderc` | St. Thérèse Couderc | św. Teresa Couderc |
+| `eymard` | St. Peter Julian Eymard | św. Piotr Julian Eymard |
+| `goretti` | St. Maria Goretti | św. Maria Goretti |
+| `mazzarello` | St. Maria Domenica Mazzarello | św. Maria Dominika Mazzarello |
+| `savio` | St. Dominic Savio | św. Dominik Savio |
+| `piusx` | St. Pius X | św. Pius X |
+| `claret` | St. Anthony Mary Claret | św. Antoni Maria Claret |
+| `pallotti` | St. Vincent Pallotti | św. Wincenty Pallotti |
+| `rita` | St. Rita of Cascia | św. Rita z Cascii |
+| `bobola` | St. Andrew Bobola | św. Andrzej Bobola |
+| `kinga` | St. Kinga of Poland | św. Kinga |
+| `frassati` | St. Pier Giorgio Frassati | św. Piotr Jerzy Frassati |
+
 ### Earlier saints
 
 The gallery also includes 15 earlier saints. Each has a painted and a graphic version for each of the four displays. These optional portraits are available through the gallery. Quick Start keeps the same images.
 
 | ID | Saint | Polish name |
 | --- | --- | --- |
-| `joseph` | Joseph of Nazareth | Józef z Nazaretu |
-| `peter` | Peter the Apostle | Piotr Apostoł |
-| `paul` | Paul the Apostle | Paweł Apostoł |
-| `magdalene` | Mary Magdalene | Maria Magdalena |
-| `augustine` | Augustine of Hippo | Augustyn z Hippony |
-| `nicholas` | Nicholas of Myra | Mikołaj z Miry |
-| `benedict` | Benedict of Nursia | Benedykt z Nursji |
-| `francis` | Francis of Assisi | Franciszek z Asyżu |
-| `anthony` | Anthony of Padua | Antoni z Padwy |
-| `clare` | Clare of Assisi | Klara z Asyżu |
-| `catherine` | Catherine of Siena | Katarzyna ze Sieny |
-| `avila` | Teresa of Ávila | Teresa z Ávili |
-| `adalbert` | Adalbert of Prague | Wojciech |
-| `jadwiga` | Jadwiga of Poland | Jadwiga Królowa |
-| `stanislaus` | Stanislaus of Kraków | Stanisław ze Szczepanowa |
+| `joseph` | St. Joseph of Nazareth | św. Józef z Nazaretu |
+| `peter` | St. Peter the Apostle | św. Piotr Apostoł |
+| `paul` | St. Paul the Apostle | św. Paweł Apostoł |
+| `magdalene` | St. Mary Magdalene | św. Maria Magdalena |
+| `augustine` | St. Augustine of Hippo | św. Augustyn z Hippony |
+| `nicholas` | St. Nicholas of Myra | św. Mikołaj z Miry |
+| `benedict` | St. Benedict of Nursia | św. Benedykt z Nursji |
+| `francis` | St. Francis of Assisi | św. Franciszek z Asyżu |
+| `anthony` | St. Anthony of Padua | św. Antoni z Padwy |
+| `clare` | St. Clare of Assisi | św. Klara z Asyżu |
+| `catherine` | St. Catherine of Siena | św. Katarzyna ze Sieny |
+| `avila` | St. Teresa of Ávila | św. Teresa z Ávili |
+| `adalbert` | St. Adalbert of Prague | św. Wojciech |
+| `jadwiga` | St. Jadwiga of Poland | św. Jadwiga Królowa |
+| `stanislaus` | St. Stanislaus of Kraków | św. Stanisław ze Szczepanowa |

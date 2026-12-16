@@ -12,3 +12,5 @@ The project license applies only to original material for which the contributors
 The 15 [Marian sites around the world](README.md#marian-sites-around-the-world) are AI-generated interpretations of local devotional figures and their surroundings. Both styles use the corresponding Smart Rosary Fátima wallpaper as a visual reference.
 
 The 15 [earlier saints](README.md#earlier-saints) in painted and graphic styles are AI-generated devotional illustrations using the Smart Rosary Padre Pio wallpapers as style references. The landscapes and buildings are artistic interpretations.
+
+The [source archive](Originals/README.md) contains AI-generated devotional interpretations, including the additional 31 saints and 32 pilgrimage sites. The [Düsseldorf church](https://www.baukunst-nrw.de/objekte/2782-st-maria-in-den-benden-duesseldorf) was used as an architectural reference. The parish emblem belongs to its respective rights holders.
