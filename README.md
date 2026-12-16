@@ -47,4 +47,27 @@ Credit **SmartRosary and its contributors**. Noncommercial forks and changes are
 
 ## Gallery
 
-Each display catalog includes painted and graphic versions of nine pilgrimage and devotional images, four mystery groups and nine saints. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The Saints collection includes Carlo Acutis, John Paul II, Faustina Kowalska, Bernadette Soubirous, Thérèse of Lisieux, John Bosco, Padre Pio, Teresa of Calcutta and Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The additional shrines are Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
+Each display catalog includes painted and graphic versions of nine pilgrimage and devotional images, four mystery groups and 24 saints. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The modern portraits include Carlo Acutis, John Paul II, Faustina Kowalska, Bernadette Soubirous, Thérèse of Lisieux, John Bosco, Padre Pio, Teresa of Calcutta and Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The additional shrines are Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
+
+
+### Earlier saints
+
+The gallery also includes 15 earlier saints. Each has a painted and a graphic version for each of the four displays. These optional portraits are available through the gallery. Quick Start keeps the same images.
+
+| ID | Saint | Polish name |
+| --- | --- | --- |
+| `joseph` | Joseph of Nazareth | Józef z Nazaretu |
+| `peter` | Peter the Apostle | Piotr Apostoł |
+| `paul` | Paul the Apostle | Paweł Apostoł |
+| `magdalene` | Mary Magdalene | Maria Magdalena |
+| `augustine` | Augustine of Hippo | Augustyn z Hippony |
+| `nicholas` | Nicholas of Myra | Mikołaj z Miry |
+| `benedict` | Benedict of Nursia | Benedykt z Nursji |
+| `francis` | Francis of Assisi | Franciszek z Asyżu |
+| `anthony` | Anthony of Padua | Antoni z Padwy |
+| `clare` | Clare of Assisi | Klara z Asyżu |
+| `catherine` | Catherine of Siena | Katarzyna ze Sieny |
+| `avila` | Teresa of Ávila | Teresa z Ávili |
+| `adalbert` | Adalbert of Prague | Wojciech |
+| `jadwiga` | Jadwiga of Poland | Jadwiga Królowa |
+| `stanislaus` | Stanislaus of Kraków | Stanisław ze Szczepanowa |

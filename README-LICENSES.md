@@ -8,3 +8,5 @@ The [SmartRosary Noncommercial Attribution License 1.0](LICENSE) permits noncomm
 PNG wallpapers and manifests have no runtime package dependencies. The rights of the original artists, photographers and institutions in supplied images and emblems are reserved. A complete image-by-image provenance record is not available here.
 
 The project license applies only to original material for which the contributors can grant rights. Third-party components, embedded art, fonts, model outputs and separately licensed files retain their original terms. This inventory does not grant rights to them.
+
+The 15 [earlier saints](README.md#earlier-saints) in painted and graphic styles are AI-generated devotional illustrations using the Smart Rosary Padre Pio wallpapers as style references. The landscapes and buildings are artistic interpretations.
