@@ -84,3 +84,8 @@ The following pairs replace the older depictions of Jesus carrying the cross. Ea
 
 - [cross-pair](Jesus/cross-pair.png)
 - [sorrowful-pair](Mysteries/sorrowful-pair.png)
+
+Both Polish priests have their own source pair, painted on the left and graphic on the right.
+
+- [Jerzy Popiełuszko](Saints/popiel-pair.png)
+- [Michał Sopoćko](Saints/sopocko-pair.png)

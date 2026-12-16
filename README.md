@@ -49,7 +49,7 @@ Credit **SmartRosary and its contributors**. Noncommercial forks and changes are
 
 See [Originals](Originals/README.md) for the full-resolution sheets and checksums. The catalog includes an explicit `category` for every wallpaper (`mary`, `jesus`, `mysteries`, `saints` or `community`). Optional fields include a short `name` and language-specific `names` fields. Saint names include the localized title. The original `label` remains available to older clients.
 
-Each display catalog includes painted and graphic versions of 55 Marian sites, 25 images of Jesus including Divine Mercy, four mystery groups, 90 saints and Blessed Chiara Luce Badano. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The modern portraits include St. Carlo Acutis, St. John Paul II, St. Faustina Kowalska, St. Bernadette Soubirous, St. Thérèse of Lisieux, St. John Bosco, St. Padre Pio, St. Teresa of Calcutta and St. Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The original Marian collection includes Fátima, Guadalupe, Częstochowa, Međugorje, Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
+Each display catalog includes painted and graphic versions of 55 Marian sites, 25 images of Jesus including Divine Mercy, four mystery groups, 90 saints and three beatified people. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The modern portraits include St. Carlo Acutis, St. John Paul II, St. Faustina Kowalska, St. Bernadette Soubirous, St. Thérèse of Lisieux, St. John Bosco, St. Padre Pio, St. Teresa of Calcutta and St. Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The original Marian collection includes Fátima, Guadalupe, Częstochowa, Međugorje, Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
 
 
 ### Marian sites around the world
@@ -202,7 +202,7 @@ The existing Divine Mercy image keeps its ID `jezus`. These 24 additional images
 
 ### Modern portraits
 
-Each person has a separate painted and graphic wallpaper in all four display sizes. The Saints gallery also includes [Blessed Chiara Luce Badano](https://www.causesanti.va/it/santi-e-beati/chiara-badano.html). Her title reflects her beatification in 2010. The collection includes five of the people [canonized on 19 October 2025](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/10/19/251019a.html).
+Each person has a separate painted and graphic wallpaper in all four display sizes. The Saints gallery also includes [Blessed Chiara Luce Badano](https://www.causesanti.va/it/santi-e-beati/chiara-badano.html). Her title reflects her beatification in 2010. The Polish priests [Blessed Jerzy Popiełuszko](https://www.causesanti.va/it/santi-e-beati/jerzy-popieluszko.html) and [Blessed Michał Sopoćko](https://www.causesanti.va/it/santi-e-beati/michal-sopocko.html) have separate entries in both styles. The collection includes five of the people [canonized on 19 October 2025](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/10/19/251019a.html).
 
 | ID | English | Polish |
 | --- | --- | --- |
@@ -242,3 +242,5 @@ Each person has a separate painted and graphic wallpaper in all four display siz
 | `orione` | St. Luigi Orione | św. Alojzy Orione |
 | `guanella` | St. Luigi Guanella | św. Alojzy Guanella |
 | `moscati` | St. Giuseppe Moscati | św. Józef Moscati |
+| `popiel` | Bl. Jerzy Popiełuszko | bł. ks. Jerzy Popiełuszko |
+| `sopocko` | Bl. Michał Sopoćko | bł. ks. Michał Sopoćko |

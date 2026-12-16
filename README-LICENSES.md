@@ -15,4 +15,6 @@ The 15 [earlier saints](README.md#earlier-saints) in painted and graphic styles 
 
 The [source archive](Originals/README.md) contains AI-generated devotional interpretations, including the additional 31 saints and 32 pilgrimage sites. The [Düsseldorf church](https://www.baukunst-nrw.de/objekte/2782-st-maria-in-den-benden-duesseldorf) was used as an architectural reference. The parish emblem belongs to its respective rights holders.
 
-The [36 modern portraits](README.md#modern-portraits) and the revised Way of the Cross and Sorrowful Mysteries pairs are AI-generated devotional illustrations. The portraits and backgrounds are artistic interpretations.
+The [38 modern portraits](README.md#modern-portraits) and the revised Way of the Cross and Sorrowful Mysteries pairs are AI-generated devotional illustrations. The portraits and backgrounds are artistic interpretations.
+
+The illustrations of [Jerzy Popiełuszko](https://www.causesanti.va/it/santi-e-beati/jerzy-popieluszko.html) and [Michał Sopoćko](https://www.causesanti.va/it/santi-e-beati/michal-sopocko.html) use the portraits published by the Dicastery for the Causes of Saints as likeness references. Only the generated artwork is included.
