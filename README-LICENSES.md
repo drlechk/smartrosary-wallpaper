@@ -9,4 +9,6 @@ PNG wallpapers and manifests have no runtime package dependencies. The rights of
 
 The project license applies only to original material for which the contributors can grant rights. Third-party components, embedded art, fonts, model outputs and separately licensed files retain their original terms. This inventory does not grant rights to them.
 
+The 15 [Marian sites around the world](README.md#marian-sites-around-the-world) are AI-generated interpretations of local devotional figures and their surroundings. Both styles use the corresponding Smart Rosary Fátima wallpaper as a visual reference.
+
 The 15 [earlier saints](README.md#earlier-saints) in painted and graphic styles are AI-generated devotional illustrations using the Smart Rosary Padre Pio wallpapers as style references. The landscapes and buildings are artistic interpretations.

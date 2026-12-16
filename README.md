@@ -47,8 +47,30 @@ Credit **SmartRosary and its contributors**. Noncommercial forks and changes are
 
 ## Gallery
 
-Each display catalog includes painted and graphic versions of nine pilgrimage and devotional images, four mystery groups and 24 saints. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The modern portraits include Carlo Acutis, John Paul II, Faustina Kowalska, Bernadette Soubirous, Thérèse of Lisieux, John Bosco, Padre Pio, Teresa of Calcutta and Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The additional shrines are Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
+Each display catalog includes painted and graphic versions of 23 Marian sites, Divine Mercy, four mystery groups and 24 saints. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The modern portraits include Carlo Acutis, John Paul II, Faustina Kowalska, Bernadette Soubirous, Thérèse of Lisieux, John Bosco, Padre Pio, Teresa of Calcutta and Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The original Marian collection includes Fátima, Guadalupe, Częstochowa, Međugorje, Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
 
+
+### Marian sites around the world
+
+The Mary filter includes these 15 additional destinations. Use the base ID for the painted illustration or append `-graphic` for the graphic style. For new Marian sites, include `"category": "mary"` and the same short place `name` in both styles and all sizes. Keep `label` for older clients.
+
+| ID | Place | Country | Polish label |
+| --- | --- | --- | --- |
+| `aparecida` | Aparecida | Brazil | Matka Boża z Aparecidy |
+| `lujan` | Luján | Argentina | Matka Boża z Luján |
+| `elcobre` | El Cobre | Cuba | Matka Boża Miłosierdzia z El Cobre |
+| `velankanni` | Velankanni | India | Matka Boża Dobrego Zdrowia z Velankanni |
+| `lavang` | La Vang | Vietnam | Matka Boża z La Vang |
+| `manaoag` | Manaoag | Philippines | Matka Boża z Manaoag |
+| `kibeho` | Kibeho | Rwanda | Matka Boża z Kibeho |
+| `algiers` | Notre-Dame d’Afrique | Algeria | Matka Boża Afrykańska z Algieru |
+| `harissa` | Harissa | Lebanon | Matka Boża Libańska z Harissy |
+| `knock` | Knock | Ireland | Matka Boża z Knock |
+| `montserrat` | Montserrat | Spain | Matka Boża z Montserrat |
+| `lichen` | Licheń | Poland | Matka Boża Licheńska |
+| `walsingham` | Walsingham | England | Matka Boża z Walsingham |
+| `sydney` | Sydney | Australia | Maryja Wspomożycielka Wiernych z Sydney |
+| `zaragoza` | Zaragoza | Spain | Matka Boża z Pilar w Saragossie |
 
 ### Earlier saints
 
