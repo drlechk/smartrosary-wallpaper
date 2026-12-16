@@ -6,19 +6,22 @@
     "Saints/adalbert-jadwiga-stanislaus.png"
   ],
   "akita": [
-    "Mixed/frassati-akita-sheshan.png"
+    "Mixed/frassati-akita-sheshan.png",
+    "Mary/Round/akita.png"
   ],
   "albertus": [
     "Saints/aquinas-dominic-albertus.png"
   ],
   "algiers": [
-    "Mary/kibeho-algiers-harissa.png"
+    "Mary/kibeho-algiers-harissa.png",
+    "Mary/Round/algiers.png"
   ],
   "alphonsa": [
     "Saints/alphonsa-thresia-euphrasia.png"
   ],
   "altoet": [
-    "Mary/mariazell-einsiedeln-altoet.png"
+    "Mary/mariazell-einsiedeln-altoet.png",
+    "Mary/Round/altoet.png"
   ],
   "andes": [
     "Saints/hurtado-andes-dulce.png"
@@ -27,7 +30,8 @@
     "Saints/benedict-francis-anthony.png"
   ],
   "aparecida": [
-    "Mary/aparecida-lujan-elcobre.png"
+    "Mary/aparecida-lujan-elcobre.png",
+    "Mary/Round/aparecida.png"
   ],
   "aquinas": [
     "Saints/aquinas-dominic-albertus.png"
@@ -45,13 +49,15 @@
     "Saints/bakhita-lwanga-porres.png"
   ],
   "banneux": [
-    "Mary/banneux-beauraing-pontmain.png"
+    "Mary/banneux-beauraing-pontmain.png",
+    "Mary/Round/banneux.png"
   ],
   "baptism": [
     "Jesus/nativity-carpenter-baptism.png"
   ],
   "beauraing": [
-    "Mary/banneux-beauraing-pontmain.png"
+    "Mary/banneux-beauraing-pontmain.png",
+    "Mary/Round/beauraing.png"
   ],
   "benedict": [
     "Saints/benedict-francis-anthony.png"
@@ -81,7 +87,8 @@
     "Saints/neumann-cabrini-seton.png"
   ],
   "carmel": [
-    "Mary/nazareth-carmel-zeitoun.png"
+    "Mary/nazareth-carmel-zeitoun.png",
+    "Mary/Round/carmel.png"
   ],
   "carpenter": [
     "Jesus/nativity-carpenter-baptism.png"
@@ -93,7 +100,8 @@
     "Saints/clare-catherine-avila.png"
   ],
   "champion": [
-    "Mary/cartago-quebec-champion.png"
+    "Mary/cartago-quebec-champion.png",
+    "Mary/Round/champion.png"
   ],
   "charbel": [
     "Saints/charbel-couderc-eymard.png"
@@ -102,7 +110,8 @@
     "Saints/chiara-gianna-joselito.png"
   ],
   "chiquin": [
-    "Mary/chiquin-lajas-copacabana.png"
+    "Mary/chiquin-lajas-copacabana.png",
+    "Mary/Round/chiquin.png"
   ],
   "chmiel": [
     "Saints/stein-chmiel-raphael.png"
@@ -131,7 +140,8 @@
   ],
   "czestochowa": [
     "Mary/guadalupe-czestochowa-wide.png",
-    "Mary/guadalupe-czestochowa.png"
+    "Mary/guadalupe-czestochowa.png",
+    "Mary/Round/czestochowa.png"
   ],
   "dominic": [
     "Saints/aquinas-dominic-albertus.png"
@@ -149,7 +159,8 @@
     "Mary/mariazell-einsiedeln-altoet.png"
   ],
   "elcobre": [
-    "Mary/aparecida-lujan-elcobre.png"
+    "Mary/aparecida-lujan-elcobre.png",
+    "Mary/Round/elcobre.png"
   ],
   "elisabeth": [
     "Saints/elisabeth-mackillop-troncatti.png"
@@ -168,7 +179,8 @@
   ],
   "fatima": [
     "Mixed/jezus-fatima-medjugorje-wide.png",
-    "Mixed/jezus-fatima-medjugorje.png"
+    "Mixed/jezus-fatima-medjugorje.png",
+    "Mary/Round/fatima.png"
   ],
   "faustina": [
     "Saints/acutis-jp2-faustina.png"
@@ -199,7 +211,8 @@
   ],
   "gietrzwald": [
     "Mary/neviges-gietrzwald-lasalette-lourdes-wide.png",
-    "Mary/neviges-gietrzwald-lasalette-lourdes.png"
+    "Mary/neviges-gietrzwald-lasalette-lourdes.png",
+    "Mary/Round/gietrzwald.png"
   ],
   "glorious": [
     "Mysteries/joyful-luminous-sorrowful-glorious-wide.png",
@@ -213,13 +226,15 @@
   ],
   "guadalupe": [
     "Mary/guadalupe-czestochowa-wide.png",
-    "Mary/guadalupe-czestochowa.png"
+    "Mary/guadalupe-czestochowa.png",
+    "Mary/Round/guadalupe.png"
   ],
   "guanella": [
     "Saints/orione-guanella-moscati.png"
   ],
   "harissa": [
-    "Mary/kibeho-algiers-harissa.png"
+    "Mary/kibeho-algiers-harissa.png",
+    "Mary/Round/harissa.png"
   ],
   "healer": [
     "Jesus/light-teacher-healer.png"
@@ -272,7 +287,8 @@
     "Mary/zarvany-levoca-kalwaria.png"
   ],
   "kibeho": [
-    "Mary/kibeho-algiers-harissa.png"
+    "Mary/kibeho-algiers-harissa.png",
+    "Mary/Round/kibeho.png"
   ],
   "king": [
     "Jesus/king-peace-shepherd.png"
@@ -281,10 +297,12 @@
     "Saints/rita-bobola-kinga.png"
   ],
   "kiwamir": [
-    "Mary/yama-kiwamir-meryemana.png"
+    "Mary/yama-kiwamir-meryemana.png",
+    "Mary/Round/kiwamir.png"
   ],
   "knock": [
-    "Mary/knock-montserrat-lichen.png"
+    "Mary/knock-montserrat-lichen.png",
+    "Mary/Round/knock.png"
   ],
   "kolbe": [
     "Saints/pio-teresa-kolbe.png"
@@ -300,16 +318,20 @@
   ],
   "lasalette": [
     "Mary/neviges-gietrzwald-lasalette-lourdes-wide.png",
-    "Mary/neviges-gietrzwald-lasalette-lourdes.png"
+    "Mary/neviges-gietrzwald-lasalette-lourdes.png",
+    "Mary/Round/lasalette.png"
   ],
   "lavang": [
-    "Mary/velankanni-lavang-manaoag.png"
+    "Mary/velankanni-lavang-manaoag.png",
+    "Mary/Round/lavang.png"
   ],
   "lepuy": [
-    "Mary/paris-lepuy-rocamadour.png"
+    "Mary/paris-lepuy-rocamadour.png",
+    "Mary/Round/lepuy.png"
   ],
   "levoca": [
-    "Mary/zarvany-levoca-kalwaria.png"
+    "Mary/zarvany-levoca-kalwaria.png",
+    "Mary/Round/levoca.png"
   ],
   "lichen": [
     "Mary/knock-montserrat-lichen.png"
@@ -321,14 +343,17 @@
     "Saints/peterrot-longo-maloyan.png"
   ],
   "loreto": [
-    "Mary/loreto-pompeii-syracuse.png"
+    "Mary/loreto-pompeii-syracuse.png",
+    "Mary/Round/loreto.png"
   ],
   "lourdes": [
     "Mary/neviges-gietrzwald-lasalette-lourdes-wide.png",
-    "Mary/neviges-gietrzwald-lasalette-lourdes.png"
+    "Mary/neviges-gietrzwald-lasalette-lourdes.png",
+    "Mary/Round/lourdes.png"
   ],
   "lujan": [
-    "Mary/aparecida-lujan-elcobre.png"
+    "Mary/aparecida-lujan-elcobre.png",
+    "Mary/Round/lujan.png"
   ],
   "luminous": [
     "Mysteries/joyful-luminous-sorrowful-glorious-wide.png",
@@ -350,13 +375,15 @@
     "Saints/peterrot-longo-maloyan.png"
   ],
   "manaoag": [
-    "Mary/velankanni-lavang-manaoag.png"
+    "Mary/velankanni-lavang-manaoag.png",
+    "Mary/Round/manaoag.png"
   ],
   "mandic": [
     "Saints/foucauld-brandsma-mandic.png"
   ],
   "mariabist": [
-    "Mary/vilnius-siluva-mariabist.png"
+    "Mary/vilnius-siluva-mariabist.png",
+    "Mary/Round/mariabist.png"
   ],
   "mariazell": [
     "Mary/mariazell-einsiedeln-altoet.png"
@@ -366,13 +393,16 @@
   ],
   "medjugorje": [
     "Mixed/jezus-fatima-medjugorje-wide.png",
-    "Mixed/jezus-fatima-medjugorje.png"
+    "Mixed/jezus-fatima-medjugorje.png",
+    "Mary/Round/medjugorje.png"
   ],
   "meryemana": [
-    "Mary/yama-kiwamir-meryemana.png"
+    "Mary/yama-kiwamir-meryemana.png",
+    "Mary/Round/meryemana.png"
   ],
   "montserrat": [
-    "Mary/knock-montserrat-lichen.png"
+    "Mary/knock-montserrat-lichen.png",
+    "Mary/Round/montserrat.png"
   ],
   "moscati": [
     "Saints/orione-guanella-moscati.png"
@@ -381,14 +411,16 @@
     "Jesus/nativity-carpenter-baptism.png"
   ],
   "nazareth": [
-    "Mary/nazareth-carmel-zeitoun.png"
+    "Mary/nazareth-carmel-zeitoun.png",
+    "Mary/Round/nazareth.png"
   ],
   "neumann": [
     "Saints/neumann-cabrini-seton.png"
   ],
   "neviges": [
     "Mary/neviges-gietrzwald-lasalette-lourdes-wide.png",
-    "Mary/neviges-gietrzwald-lasalette-lourdes.png"
+    "Mary/neviges-gietrzwald-lasalette-lourdes.png",
+    "Mary/Round/neviges.png"
   ],
   "nicholas": [
     "Saints/magdalene-augustine-nicholas.png"
@@ -403,7 +435,8 @@
     "Jesus/comfort-well-pantocrat.png"
   ],
   "paris": [
-    "Mary/paris-lepuy-rocamadour.png"
+    "Mary/paris-lepuy-rocamadour.png",
+    "Mary/Round/paris.png"
   ],
   "paul": [
     "Saints/joseph-peter-paul.png"
@@ -434,10 +467,12 @@
     "PMK/st-maria-in-den-benden.png"
   ],
   "pompeii": [
-    "Mary/loreto-pompeii-syracuse.png"
+    "Mary/loreto-pompeii-syracuse.png",
+    "Mary/Round/pompeii.png"
   ],
   "pontmain": [
-    "Mary/banneux-beauraing-pontmain.png"
+    "Mary/banneux-beauraing-pontmain.png",
+    "Mary/Round/pontmain.png"
   ],
   "popiel": [
     "Saints/popiel-pair.png"
@@ -449,7 +484,8 @@
     "Jesus/priest-eucharist-vine.png"
   ],
   "quebec": [
-    "Mary/cartago-quebec-champion.png"
+    "Mary/cartago-quebec-champion.png",
+    "Mary/Round/quebec.png"
   ],
   "raphael": [
     "Saints/stein-chmiel-raphael.png"
@@ -461,7 +497,8 @@
     "Saints/rita-bobola-kinga.png"
   ],
   "rocamadour": [
-    "Mary/paris-lepuy-rocamadour.png"
+    "Mary/paris-lepuy-rocamadour.png",
+    "Mary/Round/rocamadour.png"
   ],
   "romero": [
     "Saints/john23-paul6-romero.png"
@@ -479,10 +516,12 @@
     "Jesus/king-peace-shepherd.png"
   ],
   "sheshan": [
-    "Mary/sheshan.png"
+    "Mary/sheshan.png",
+    "Mary/Round/sheshan.png"
   ],
   "siluva": [
-    "Mary/vilnius-siluva-mariabist.png"
+    "Mary/vilnius-siluva-mariabist.png",
+    "Mary/Round/siluva.png"
   ],
   "sopocko": [
     "Saints/sopocko-pair.png"
@@ -499,10 +538,12 @@
     "Saints/stein-chmiel-raphael.png"
   ],
   "sydney": [
-    "Mary/walsingham-sydney-zaragoza.png"
+    "Mary/walsingham-sydney-zaragoza.png",
+    "Mary/Round/sydney.png"
   ],
   "syracuse": [
-    "Mary/loreto-pompeii-syracuse.png"
+    "Mary/loreto-pompeii-syracuse.png",
+    "Mary/Round/syracuse.png"
   ],
   "teacher": [
     "Jesus/light-teacher-healer.png"
@@ -526,7 +567,8 @@
     "Saints/urszula-pelczar-gorazd.png"
   ],
   "velankanni": [
-    "Mary/velankanni-lavang-manaoag.png"
+    "Mary/velankanni-lavang-manaoag.png",
+    "Mary/Round/velankanni.png"
   ],
   "vianney": [
     "Saints/vianney-gemma-gabriel.png"
@@ -538,7 +580,8 @@
     "Jesus/priest-eucharist-vine.png"
   ],
   "walsingham": [
-    "Mary/walsingham-sydney-zaragoza.png"
+    "Mary/walsingham-sydney-zaragoza.png",
+    "Mary/Round/walsingham.png"
   ],
   "well": [
     "Jesus/comfort-well-pantocrat.png"
@@ -547,12 +590,14 @@
     "Mary/yama-kiwamir-meryemana.png"
   ],
   "zaragoza": [
-    "Mary/walsingham-sydney-zaragoza.png"
+    "Mary/walsingham-sydney-zaragoza.png",
+    "Mary/Round/zaragoza.png"
   ],
   "zarvany": [
     "Mary/zarvany-levoca-kalwaria.png"
   ],
   "zeitoun": [
-    "Mary/nazareth-carmel-zeitoun.png"
+    "Mary/nazareth-carmel-zeitoun.png",
+    "Mary/Round/zeitoun.png"
   ]
 }
