@@ -14,8 +14,14 @@
   "algiers": [
     "Mary/kibeho-algiers-harissa.png"
   ],
+  "alphonsa": [
+    "Saints/alphonsa-thresia-euphrasia.png"
+  ],
   "altoet": [
     "Mary/mariazell-einsiedeln-altoet.png"
+  ],
+  "andes": [
+    "Saints/hurtado-andes-dulce.png"
   ],
   "anthony": [
     "Saints/benedict-francis-anthony.png"
@@ -53,6 +59,9 @@
   "bernadette": [
     "Saints/bernadette-therese-bosco.png"
   ],
+  "bessette": [
+    "Saints/bessette-drexel-cope.png"
+  ],
   "blood": [
     "Jesus/sacred-blood-holyname.png"
   ],
@@ -61,6 +70,9 @@
   ],
   "bosco": [
     "Saints/bernadette-therese-bosco.png"
+  ],
+  "brandsma": [
+    "Saints/foucauld-brandsma-mandic.png"
   ],
   "bread": [
     "Jesus/risen-ascension-bread.png"
@@ -86,6 +98,9 @@
   "charbel": [
     "Saints/charbel-couderc-eymard.png"
   ],
+  "chiara": [
+    "Saints/chiara-gianna-joselito.png"
+  ],
   "chiquin": [
     "Mary/chiquin-lajas-copacabana.png"
   ],
@@ -104,10 +119,14 @@
   "copacabana": [
     "Mary/chiquin-lajas-copacabana.png"
   ],
+  "cope": [
+    "Saints/bessette-drexel-cope.png"
+  ],
   "couderc": [
     "Saints/charbel-couderc-eymard.png"
   ],
   "cross": [
+    "Jesus/cross-pair.png",
     "Jesus/gethsemane-eccehomo-cross.png"
   ],
   "czestochowa": [
@@ -116,6 +135,12 @@
   ],
   "dominic": [
     "Saints/aquinas-dominic-albertus.png"
+  ],
+  "drexel": [
+    "Saints/bessette-drexel-cope.png"
+  ],
+  "dulce": [
+    "Saints/hurtado-andes-dulce.png"
   ],
   "eccehomo": [
     "Jesus/gethsemane-eccehomo-cross.png"
@@ -126,8 +151,17 @@
   "elcobre": [
     "Mary/aparecida-lujan-elcobre.png"
   ],
+  "elisabeth": [
+    "Saints/elisabeth-mackillop-troncatti.png"
+  ],
+  "escriva": [
+    "Saints/jacinta-francisco-escriva.png"
+  ],
   "eucharist": [
     "Jesus/priest-eucharist-vine.png"
+  ],
+  "euphrasia": [
+    "Saints/alphonsa-thresia-euphrasia.png"
   ],
   "eymard": [
     "Saints/charbel-couderc-eymard.png"
@@ -139,8 +173,14 @@
   "faustina": [
     "Saints/acutis-jp2-faustina.png"
   ],
+  "foucauld": [
+    "Saints/foucauld-brandsma-mandic.png"
+  ],
   "francis": [
     "Saints/benedict-francis-anthony.png"
+  ],
+  "francisco": [
+    "Saints/jacinta-francisco-escriva.png"
   ],
   "frassati": [
     "Mixed/frassati-akita-sheshan.png"
@@ -154,6 +194,9 @@
   "gethsemane": [
     "Jesus/gethsemane-eccehomo-cross.png"
   ],
+  "gianna": [
+    "Saints/chiara-gianna-joselito.png"
+  ],
   "gietrzwald": [
     "Mary/neviges-gietrzwald-lasalette-lourdes-wide.png",
     "Mary/neviges-gietrzwald-lasalette-lourdes.png"
@@ -162,6 +205,9 @@
     "Mysteries/joyful-luminous-sorrowful-glorious-wide.png",
     "Mysteries/joyful-luminous-sorrowful-glorious.png"
   ],
+  "gorazd": [
+    "Saints/urszula-pelczar-gorazd.png"
+  ],
   "goretti": [
     "Saints/goretti-mazzarello-savio.png"
   ],
@@ -169,11 +215,17 @@
     "Mary/guadalupe-czestochowa-wide.png",
     "Mary/guadalupe-czestochowa.png"
   ],
+  "guanella": [
+    "Saints/orione-guanella-moscati.png"
+  ],
   "harissa": [
     "Mary/kibeho-algiers-harissa.png"
   ],
   "healer": [
     "Jesus/light-teacher-healer.png"
+  ],
+  "hernandez": [
+    "Saints/toribio-magallanes-hernandez.png"
   ],
   "hildegard": [
     "Saints/hildegard-joan-ignatius.png"
@@ -181,8 +233,14 @@
   "holyname": [
     "Jesus/sacred-blood-holyname.png"
   ],
+  "hurtado": [
+    "Saints/hurtado-andes-dulce.png"
+  ],
   "ignatius": [
     "Saints/hildegard-joan-ignatius.png"
+  ],
+  "jacinta": [
+    "Saints/jacinta-francisco-escriva.png"
   ],
   "jadwiga": [
     "Saints/adalbert-jadwiga-stanislaus.png"
@@ -193,6 +251,12 @@
   ],
   "joan": [
     "Saints/hildegard-joan-ignatius.png"
+  ],
+  "john23": [
+    "Saints/john23-paul6-romero.png"
+  ],
+  "joselito": [
+    "Saints/chiara-gianna-joselito.png"
   ],
   "joseph": [
     "Saints/joseph-peter-paul.png"
@@ -253,6 +317,9 @@
   "light": [
     "Jesus/light-teacher-healer.png"
   ],
+  "longo": [
+    "Saints/peterrot-longo-maloyan.png"
+  ],
   "loreto": [
     "Mary/loreto-pompeii-syracuse.png"
   ],
@@ -270,11 +337,23 @@
   "lwanga": [
     "Saints/bakhita-lwanga-porres.png"
   ],
+  "mackillop": [
+    "Saints/elisabeth-mackillop-troncatti.png"
+  ],
+  "magallanes": [
+    "Saints/toribio-magallanes-hernandez.png"
+  ],
   "magdalene": [
     "Saints/magdalene-augustine-nicholas.png"
   ],
+  "maloyan": [
+    "Saints/peterrot-longo-maloyan.png"
+  ],
   "manaoag": [
     "Mary/velankanni-lavang-manaoag.png"
+  ],
+  "mandic": [
+    "Saints/foucauld-brandsma-mandic.png"
   ],
   "mariabist": [
     "Mary/vilnius-siluva-mariabist.png"
@@ -295,6 +374,9 @@
   "montserrat": [
     "Mary/knock-montserrat-lichen.png"
   ],
+  "moscati": [
+    "Saints/orione-guanella-moscati.png"
+  ],
   "nativity": [
     "Jesus/nativity-carpenter-baptism.png"
   ],
@@ -311,6 +393,9 @@
   "nicholas": [
     "Saints/magdalene-augustine-nicholas.png"
   ],
+  "orione": [
+    "Saints/orione-guanella-moscati.png"
+  ],
   "pallotti": [
     "Saints/piusx-claret-pallotti.png"
   ],
@@ -323,11 +408,20 @@
   "paul": [
     "Saints/joseph-peter-paul.png"
   ],
+  "paul6": [
+    "Saints/john23-paul6-romero.png"
+  ],
   "peace": [
     "Jesus/king-peace-shepherd.png"
   ],
+  "pelczar": [
+    "Saints/urszula-pelczar-gorazd.png"
+  ],
   "peter": [
     "Saints/joseph-peter-paul.png"
+  ],
+  "peterrot": [
+    "Saints/peterrot-longo-maloyan.png"
   ],
   "pio": [
     "Saints/pio-teresa-kolbe.png"
@@ -366,6 +460,9 @@
   "rocamadour": [
     "Mary/paris-lepuy-rocamadour.png"
   ],
+  "romero": [
+    "Saints/john23-paul6-romero.png"
+  ],
   "sacred": [
     "Jesus/sacred-blood-holyname.png"
   ],
@@ -385,6 +482,7 @@
     "Mary/vilnius-siluva-mariabist.png"
   ],
   "sorrowful": [
+    "Mysteries/sorrowful-pair.png",
     "Mysteries/joyful-luminous-sorrowful-glorious-wide.png",
     "Mysteries/joyful-luminous-sorrowful-glorious.png"
   ],
@@ -408,6 +506,18 @@
   ],
   "therese": [
     "Saints/bernadette-therese-bosco.png"
+  ],
+  "thresia": [
+    "Saints/alphonsa-thresia-euphrasia.png"
+  ],
+  "toribio": [
+    "Saints/toribio-magallanes-hernandez.png"
+  ],
+  "troncatti": [
+    "Saints/elisabeth-mackillop-troncatti.png"
+  ],
+  "urszula": [
+    "Saints/urszula-pelczar-gorazd.png"
   ],
   "velankanni": [
     "Mary/velankanni-lavang-manaoag.png"

@@ -67,3 +67,20 @@ The [device catalog](../manifest.json) points only to device-size assets. Source
 - [nativity-carpenter-baptism](Jesus/nativity-carpenter-baptism.png)
 - [priest-eucharist-vine](Jesus/priest-eucharist-vine.png)
 - [comfort-well-pantocrat](Jesus/comfort-well-pantocrat.png)
+- [chiara-gianna-joselito](Saints/chiara-gianna-joselito.png)
+- [john23-paul6-romero](Saints/john23-paul6-romero.png)
+- [jacinta-francisco-escriva](Saints/jacinta-francisco-escriva.png)
+- [foucauld-brandsma-mandic](Saints/foucauld-brandsma-mandic.png)
+- [bessette-drexel-cope](Saints/bessette-drexel-cope.png)
+- [urszula-pelczar-gorazd](Saints/urszula-pelczar-gorazd.png)
+- [hurtado-andes-dulce](Saints/hurtado-andes-dulce.png)
+- [alphonsa-thresia-euphrasia](Saints/alphonsa-thresia-euphrasia.png)
+- [toribio-magallanes-hernandez](Saints/toribio-magallanes-hernandez.png)
+- [peterrot-longo-maloyan](Saints/peterrot-longo-maloyan.png)
+- [elisabeth-mackillop-troncatti](Saints/elisabeth-mackillop-troncatti.png)
+- [orione-guanella-moscati](Saints/orione-guanella-moscati.png)
+
+The following pairs replace the older depictions of Jesus carrying the cross. Each original shows the painted version on the left and the graphic version on the right. Earlier source sheets are retained for reference.
+
+- [cross-pair](Jesus/cross-pair.png)
+- [sorrowful-pair](Mysteries/sorrowful-pair.png)

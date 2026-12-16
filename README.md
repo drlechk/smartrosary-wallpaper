@@ -49,7 +49,7 @@ Credit **SmartRosary and its contributors**. Noncommercial forks and changes are
 
 See [Originals](Originals/README.md) for the full-resolution sheets and checksums. The catalog includes an explicit `category` for every wallpaper (`mary`, `jesus`, `mysteries`, `saints` or `community`). Optional fields include a short `name` and language-specific `names` fields. Saint names include the localized title. The original `label` remains available to older clients.
 
-Each display catalog includes painted and graphic versions of 55 Marian sites, 25 images of Jesus including Divine Mercy, four mystery groups and 55 saints. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The modern portraits include St. Carlo Acutis, St. John Paul II, St. Faustina Kowalska, St. Bernadette Soubirous, St. Thérèse of Lisieux, St. John Bosco, St. Padre Pio, St. Teresa of Calcutta and St. Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The original Marian collection includes Fátima, Guadalupe, Częstochowa, Međugorje, Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
+Each display catalog includes painted and graphic versions of 55 Marian sites, 25 images of Jesus including Divine Mercy, four mystery groups, 90 saints and Blessed Chiara Luce Badano. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The modern portraits include St. Carlo Acutis, St. John Paul II, St. Faustina Kowalska, St. Bernadette Soubirous, St. Thérèse of Lisieux, St. John Bosco, St. Padre Pio, St. Teresa of Calcutta and St. Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The original Marian collection includes Fátima, Guadalupe, Częstochowa, Međugorje, Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
 
 
 ### Marian sites around the world
@@ -199,3 +199,46 @@ The existing Divine Mercy image keeps its ID `jezus`. These 24 additional images
 | `comfort` | Comfort of the afflicted | Pociecha strapionych |
 | `well` | Fountain of Life | Źródło życia |
 | `pantocrat` | Christ Pantocrator | Chrystus Pantokrator |
+
+### Modern portraits
+
+Each person has a separate painted and graphic wallpaper in all four display sizes. The Saints gallery also includes [Blessed Chiara Luce Badano](https://www.causesanti.va/it/santi-e-beati/chiara-badano.html). Her title reflects her beatification in 2010. The collection includes five of the people [canonized on 19 October 2025](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/10/19/251019a.html).
+
+| ID | English | Polish |
+| --- | --- | --- |
+| `chiara` | Bl. Chiara Luce Badano | bł. Chiara Luce Badano |
+| `gianna` | St. Gianna Beretta Molla | św. Joanna Beretta Molla |
+| `joselito` | St. José Sánchez del Río | św. José Sánchez del Río |
+| `john23` | St. John XXIII | św. Jan XXIII |
+| `paul6` | St. Paul VI | św. Paweł VI |
+| `romero` | St. Óscar Romero | św. Óscar Romero |
+| `jacinta` | St. Jacinta Marto | św. Hiacynta Marto |
+| `francisco` | St. Francisco Marto | św. Franciszek Marto |
+| `escriva` | St. Josemaría Escrivá | św. Josemaría Escrivá |
+| `foucauld` | St. Charles de Foucauld | św. Karol de Foucauld |
+| `brandsma` | St. Titus Brandsma | św. Tytus Brandsma |
+| `mandic` | St. Leopold Mandić | św. Leopold Mandić |
+| `bessette` | St. André Bessette | św. Andrzej Bessette |
+| `drexel` | St. Katharine Drexel | św. Katarzyna Drexel |
+| `cope` | St. Marianne Cope | św. Marianna Cope |
+| `urszula` | St. Urszula Ledóchowska | św. Urszula Ledóchowska |
+| `pelczar` | St. Józef Sebastian Pelczar | św. Józef Sebastian Pelczar |
+| `gorazd` | St. Zygmunt Gorazdowski | św. Zygmunt Gorazdowski |
+| `hurtado` | St. Alberto Hurtado | św. Albert Hurtado |
+| `andes` | St. Teresa of the Andes | św. Teresa z Andów |
+| `dulce` | St. Dulce of the Poor | św. Dulce od Ubogich |
+| `alphonsa` | St. Alphonsa of India | św. Alfonsa z Indii |
+| `thresia` | St. Mariam Thresia | św. Mariam Thresia |
+| `euphrasia` | St. Euphrasia Eluvathingal | św. Euphrasia Eluvathingal |
+| `toribio` | St. Toribio Romo | św. Toribio Romo |
+| `magallanes` | St. Cristóbal Magallanes | św. Cristóbal Magallanes |
+| `hernandez` | St. José Gregorio Hernández | św. José Gregorio Hernández |
+| `peterrot` | St. Peter To Rot | św. Piotr To Rot |
+| `longo` | St. Bartolo Longo | św. Bartolo Longo |
+| `maloyan` | St. Ignatius Maloyan | św. Ignacy Maloyan |
+| `elisabeth` | St. Elizabeth of the Trinity | św. Elżbieta od Trójcy Przenajświętszej |
+| `mackillop` | St. Mary MacKillop | św. Maria MacKillop |
+| `troncatti` | St. Maria Troncatti | św. Maria Troncatti |
+| `orione` | St. Luigi Orione | św. Alojzy Orione |
+| `guanella` | St. Luigi Guanella | św. Alojzy Guanella |
+| `moscati` | St. Giuseppe Moscati | św. Józef Moscati |
