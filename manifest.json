@@ -35,6 +35,7 @@
     { "id": "pio", "label": "Ojciec Pio", "url": "img-240-png/pio.png?v=7b080da68b" },
     { "id": "teresa", "label": "Matka Teresa z Kalkuty", "url": "img-240-png/teresa.png?v=945d05e452" },
     { "id": "kolbe", "label": "Maksymilian Kolbe", "url": "img-240-png/kolbe.png?v=8306f63515" },
+    { "id": "kolbe41", "label": "Maksymilian Kolbe · Auschwitz", "url": "img-240-png/kolbe41.png?v=bcff94afc7" },
     { "id": "acutis-graphic", "label": "Carlo Acutis · grafika", "url": "img-240-png/graphic/acutis.png?v=0c84df337a" },
     { "id": "jp2-graphic", "label": "Jan Paweł II · grafika", "url": "img-240-png/graphic/jp2.png?v=d2cd49761f" },
     { "id": "faustina-graphic", "label": "Faustyna Kowalska · grafika", "url": "img-240-png/graphic/faustina.png?v=b5c4051252" },
@@ -44,6 +45,7 @@
     { "id": "pio-graphic", "label": "Ojciec Pio · grafika", "url": "img-240-png/graphic/pio.png?v=8ca500bf62" },
     { "id": "teresa-graphic", "label": "Matka Teresa z Kalkuty · grafika", "url": "img-240-png/graphic/teresa.png?v=d5e5c225f1" },
     { "id": "kolbe-graphic", "label": "Maksymilian Kolbe · grafika", "url": "img-240-png/graphic/kolbe.png?v=ad31c25eae" },
+    { "id": "kolbe41-graphic", "label": "Maksymilian Kolbe · Auschwitz · grafika", "url": "img-240-png/graphic/kolbe41.png?v=56c0b40ec8" },
     { "id": "pmkdus", "label": "PMK Düsseldorf", "url": "img-240-png/pmkdus.png?v=4b49be15c5" },
     { "id": "zywyrozaniec", "label": "Żywy Różaniec", "url": "img-240-png/zywyrozaniec.png" }
   ],
@@ -83,6 +85,7 @@
     { "id": "pio", "label": "Ojciec Pio", "url": "img-466-png/pio.png?v=37b5a3672c" },
     { "id": "teresa", "label": "Matka Teresa z Kalkuty", "url": "img-466-png/teresa.png?v=98c64c0a40" },
     { "id": "kolbe", "label": "Maksymilian Kolbe", "url": "img-466-png/kolbe.png?v=a45c4dd67e" },
+    { "id": "kolbe41", "label": "Maksymilian Kolbe · Auschwitz", "url": "img-466-png/kolbe41.png?v=02af94d711" },
     { "id": "acutis-graphic", "label": "Carlo Acutis · grafika", "url": "img-466-png/graphic/acutis.png?v=e96dacf0f6" },
     { "id": "jp2-graphic", "label": "Jan Paweł II · grafika", "url": "img-466-png/graphic/jp2.png?v=d2e0f3a840" },
     { "id": "faustina-graphic", "label": "Faustyna Kowalska · grafika", "url": "img-466-png/graphic/faustina.png?v=c978485312" },
@@ -92,6 +95,7 @@
     { "id": "pio-graphic", "label": "Ojciec Pio · grafika", "url": "img-466-png/graphic/pio.png?v=7894c0d788" },
     { "id": "teresa-graphic", "label": "Matka Teresa z Kalkuty · grafika", "url": "img-466-png/graphic/teresa.png?v=8dad3576f9" },
     { "id": "kolbe-graphic", "label": "Maksymilian Kolbe · grafika", "url": "img-466-png/graphic/kolbe.png?v=92745df071" },
+    { "id": "kolbe41-graphic", "label": "Maksymilian Kolbe · Auschwitz · grafika", "url": "img-466-png/graphic/kolbe41.png?v=4ab9f9a81b" },
     { "id": "pmkdus", "label": "PMK Düsseldorf", "url": "img-466-png/pmkdus.png?v=8062d6e102" }
   ],
   "368x448": [
@@ -130,6 +134,7 @@
     { "id": "pio", "label": "Ojciec Pio", "url": "img-368x448-png/pio.png?v=fbbbf5d6e7" },
     { "id": "teresa", "label": "Matka Teresa z Kalkuty", "url": "img-368x448-png/teresa.png?v=9dd1c7932e" },
     { "id": "kolbe", "label": "Maksymilian Kolbe", "url": "img-368x448-png/kolbe.png?v=ef3a33f14a" },
+    { "id": "kolbe41", "label": "Maksymilian Kolbe · Auschwitz", "url": "img-368x448-png/kolbe41.png?v=e57bfa82c9" },
     { "id": "acutis-graphic", "label": "Carlo Acutis · grafika", "url": "img-368x448-png/graphic/acutis.png?v=9d8e7e4f52" },
     { "id": "jp2-graphic", "label": "Jan Paweł II · grafika", "url": "img-368x448-png/graphic/jp2.png?v=63bac3321b" },
     { "id": "faustina-graphic", "label": "Faustyna Kowalska · grafika", "url": "img-368x448-png/graphic/faustina.png?v=e7832ecdf4" },
@@ -139,6 +144,7 @@
     { "id": "pio-graphic", "label": "Ojciec Pio · grafika", "url": "img-368x448-png/graphic/pio.png?v=229e24f53e" },
     { "id": "teresa-graphic", "label": "Matka Teresa z Kalkuty · grafika", "url": "img-368x448-png/graphic/teresa.png?v=3b5e040e09" },
     { "id": "kolbe-graphic", "label": "Maksymilian Kolbe · grafika", "url": "img-368x448-png/graphic/kolbe.png?v=f41a742765" },
+    { "id": "kolbe41-graphic", "label": "Maksymilian Kolbe · Auschwitz · grafika", "url": "img-368x448-png/graphic/kolbe41.png?v=7361c9486c" },
     { "id": "pmkdus", "label": "PMK Düsseldorf", "url": "img-368x448-png/pmkdus.png?v=73d1c97eed" }
   ],
   "448x368": [
@@ -177,6 +183,7 @@
     { "id": "pio", "label": "Ojciec Pio", "url": "img-448x368-png/pio.png?v=39605fb67c" },
     { "id": "teresa", "label": "Matka Teresa z Kalkuty", "url": "img-448x368-png/teresa.png?v=ea8a59635b" },
     { "id": "kolbe", "label": "Maksymilian Kolbe", "url": "img-448x368-png/kolbe.png?v=49ab51e466" },
+    { "id": "kolbe41", "label": "Maksymilian Kolbe · Auschwitz", "url": "img-448x368-png/kolbe41.png?v=652e2153c7" },
     { "id": "acutis-graphic", "label": "Carlo Acutis · grafika", "url": "img-448x368-png/graphic/acutis.png?v=979ce371ca" },
     { "id": "jp2-graphic", "label": "Jan Paweł II · grafika", "url": "img-448x368-png/graphic/jp2.png?v=6e85e2a6e5" },
     { "id": "faustina-graphic", "label": "Faustyna Kowalska · grafika", "url": "img-448x368-png/graphic/faustina.png?v=876977bfdf" },
@@ -186,6 +193,7 @@
     { "id": "pio-graphic", "label": "Ojciec Pio · grafika", "url": "img-448x368-png/graphic/pio.png?v=1ec0ddce81" },
     { "id": "teresa-graphic", "label": "Matka Teresa z Kalkuty · grafika", "url": "img-448x368-png/graphic/teresa.png?v=072aef0150" },
     { "id": "kolbe-graphic", "label": "Maksymilian Kolbe · grafika", "url": "img-448x368-png/graphic/kolbe.png?v=34039e469b" },
+    { "id": "kolbe41-graphic", "label": "Maksymilian Kolbe · Auschwitz · grafika", "url": "img-448x368-png/graphic/kolbe41.png?v=757115c24e" },
     { "id": "pmkdus", "label": "PMK Düsseldorf", "url": "img-448x368-png/pmkdus.png?v=2bcea54553" }
   ]
 }
