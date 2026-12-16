@@ -140,6 +140,8 @@
     "Jesus/gethsemane-eccehomo-cross.png"
   ],
   "czestochowa": [
+    "Mary/Round/czestochowa-v2.png",
+    "Mary/czestochowa-pair.png",
     "Mary/guadalupe-czestochowa-wide.png",
     "Mary/guadalupe-czestochowa.png",
     "Mary/Round/czestochowa.png"
@@ -179,6 +181,8 @@
     "Saints/charbel-couderc-eymard.png"
   ],
   "fatima": [
+    "Mary/Round/fatima-v2.png",
+    "Mary/fatima-pair.png",
     "Mixed/jezus-fatima-medjugorje-wide.png",
     "Mixed/jezus-fatima-medjugorje.png",
     "Mary/Round/fatima.png"
@@ -211,11 +215,14 @@
     "Saints/chiara-gianna-joselito.png"
   ],
   "gietrzwald": [
+    "Mary/Round/gietrzwald-v2.png",
+    "Mary/gietrzwald-pair.png",
     "Mary/neviges-gietrzwald-lasalette-lourdes-wide.png",
     "Mary/neviges-gietrzwald-lasalette-lourdes.png",
     "Mary/Round/gietrzwald.png"
   ],
   "glorious": [
+    "Mysteries/glorious-v2-pair.png",
     "Mysteries/joyful-luminous-sorrowful-glorious-wide.png",
     "Mysteries/joyful-luminous-sorrowful-glorious.png"
   ],
@@ -226,6 +233,8 @@
     "Saints/goretti-mazzarello-savio.png"
   ],
   "guadalupe": [
+    "Mary/Round/guadalupe-v2.png",
+    "Mary/guadalupe-pair.png",
     "Mary/guadalupe-czestochowa-wide.png",
     "Mary/guadalupe-czestochowa.png",
     "Mary/Round/guadalupe.png"
@@ -262,6 +271,7 @@
     "Saints/adalbert-jadwiga-stanislaus.png"
   ],
   "jezus": [
+    "Jesus/jezus-pair.png",
     "Mixed/jezus-fatima-medjugorje-wide.png",
     "Mixed/jezus-fatima-medjugorje.png"
   ],
@@ -278,6 +288,7 @@
     "Saints/joseph-peter-paul.png"
   ],
   "joyful": [
+    "Mysteries/joyful-v2-pair.png",
     "Mysteries/joyful-luminous-sorrowful-glorious-wide.png",
     "Mysteries/joyful-luminous-sorrowful-glorious.png"
   ],
@@ -318,6 +329,8 @@
     "Mary/chiquin-lajas-copacabana.png"
   ],
   "lasalette": [
+    "Mary/Round/lasalette-v2.png",
+    "Mary/lasalette-pair.png",
     "Mary/neviges-gietrzwald-lasalette-lourdes-wide.png",
     "Mary/neviges-gietrzwald-lasalette-lourdes.png",
     "Mary/Round/lasalette.png"
@@ -348,6 +361,8 @@
     "Mary/Round/loreto.png"
   ],
   "lourdes": [
+    "Mary/Round/lourdes-v2.png",
+    "Mary/lourdes-pair.png",
     "Mary/neviges-gietrzwald-lasalette-lourdes-wide.png",
     "Mary/neviges-gietrzwald-lasalette-lourdes.png",
     "Mary/Round/lourdes.png"
@@ -357,6 +372,7 @@
     "Mary/Round/lujan.png"
   ],
   "luminous": [
+    "Mysteries/luminous-v2-pair.png",
     "Mysteries/joyful-luminous-sorrowful-glorious-wide.png",
     "Mysteries/joyful-luminous-sorrowful-glorious.png"
   ],
@@ -393,6 +409,8 @@
     "Saints/goretti-mazzarello-savio.png"
   ],
   "medjugorje": [
+    "Mary/Round/medjugorje-v2.png",
+    "Mary/medjugorje-pair.png",
     "Mixed/jezus-fatima-medjugorje-wide.png",
     "Mixed/jezus-fatima-medjugorje.png",
     "Mary/Round/medjugorje.png"
@@ -419,6 +437,8 @@
     "Saints/neumann-cabrini-seton.png"
   ],
   "neviges": [
+    "Mary/Round/neviges-v2.png",
+    "Mary/neviges-pair.png",
     "Mary/neviges-gietrzwald-lasalette-lourdes-wide.png",
     "Mary/neviges-gietrzwald-lasalette-lourdes.png",
     "Mary/Round/neviges.png"
@@ -464,6 +484,8 @@
     "Saints/piusx-claret-pallotti.png"
   ],
   "pmkdus": [
+    "PMK/round.png",
+    "PMK/st-maria-in-den-benden-sky.png",
     "PMK/banner.svg",
     "PMK/st-maria-in-den-benden.png"
   ],
@@ -530,6 +552,7 @@
     "Saints/sopocko-pair.png"
   ],
   "sorrowful": [
+    "Mysteries/sorrowful-v2-pair.png",
     "Mysteries/sorrowful-pair.png",
     "Mysteries/joyful-luminous-sorrowful-glorious-wide.png",
     "Mysteries/joyful-luminous-sorrowful-glorious.png"
@@ -602,5 +625,41 @@
   "zeitoun": [
     "Mary/nazareth-carmel-zeitoun.png",
     "Mary/Round/zeitoun.png"
+  ],
+  "andrew": [
+    "Saints/andrew-james-john.png"
+  ],
+  "james": [
+    "Saints/andrew-james-john.png"
+  ],
+  "john": [
+    "Saints/andrew-james-john.png"
+  ],
+  "philip": [
+    "Saints/philip-barthol-thomas.png"
+  ],
+  "barthol": [
+    "Saints/philip-barthol-thomas.png"
+  ],
+  "thomas": [
+    "Saints/philip-barthol-thomas.png"
+  ],
+  "matthew": [
+    "Saints/matthew-jamesless-jude.png"
+  ],
+  "jamesless": [
+    "Saints/matthew-jamesless-jude.png"
+  ],
+  "jude": [
+    "Saints/matthew-jamesless-jude.png"
+  ],
+  "simon": [
+    "Saints/simon-matthias-barnabas.png"
+  ],
+  "matthias": [
+    "Saints/simon-matthias-barnabas.png"
+  ],
+  "barnabas": [
+    "Saints/simon-matthias-barnabas.png"
   ]
 }

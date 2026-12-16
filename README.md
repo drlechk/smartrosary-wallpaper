@@ -49,7 +49,7 @@ Credit **SmartRosary and its contributors**. Noncommercial forks and changes are
 
 See [Originals](Originals/README.md) for the full-resolution sheets and checksums. The catalog includes an explicit `category` for every wallpaper (`mary`, `jesus`, `mysteries`, `saints` or `community`). Optional fields include a short `name` and language-specific `names` fields. Saint names include the localized title. The original `label` remains available to older clients.
 
-Each display catalog includes painted and graphic versions of 55 Marian sites, 25 images of Jesus including Divine Mercy, four mystery groups, 90 saints and three beatified people. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The modern portraits include St. Carlo Acutis, St. John Paul II, St. Faustina Kowalska, St. Bernadette Soubirous, St. Thérèse of Lisieux, St. John Bosco, St. Padre Pio, St. Teresa of Calcutta and St. Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The original Marian collection includes Fátima, Guadalupe, Częstochowa, Međugorje, Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
+Each display catalog includes painted and graphic versions of 55 Marian sites, 25 images of Jesus including Divine Mercy, four mystery groups, 102 saints and three beatified people. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The modern portraits include St. Carlo Acutis, St. John Paul II, St. Faustina Kowalska, St. Bernadette Soubirous, St. Thérèse of Lisieux, St. John Bosco, St. Padre Pio, St. Teresa of Calcutta and St. Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The original Marian collection includes Fátima, Guadalupe, Częstochowa, Međugorje, Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
 
 
 ### Marian sites around the world
@@ -110,6 +110,25 @@ The Mary filter includes these 15 additional destinations. Use the base ID for t
 | `cartago` | Cartago | Costa Rica |
 | `quebec` | Cap-de-la-Madeleine | Canada |
 | `champion` | Champion · Wisconsin | United States |
+
+### Apostles
+
+The Apostles filter also shows these saints under Saints. Peter and Paul retain their existing IDs. Matthias is included in the Twelve, and Paul and Barnabas are also represented. Each person has both styles.
+
+| ID | English | Polish |
+| --- | --- | --- |
+| `andrew` | St. Andrew | św. Andrzej |
+| `james` | St. James the Greater | św. Jakub Starszy |
+| `john` | St. John the Apostle | św. Jan Apostoł |
+| `philip` | St. Philip | św. Filip |
+| `barthol` | St. Bartholomew | św. Bartłomiej |
+| `thomas` | St. Thomas the Apostle | św. Tomasz Apostoł |
+| `matthew` | St. Matthew | św. Mateusz |
+| `jamesless` | St. James the Less | św. Jakub Młodszy |
+| `jude` | St. Jude Thaddeus | św. Juda Tadeusz |
+| `simon` | St. Simon the Zealot | św. Szymon Gorliwy |
+| `matthias` | St. Matthias | św. Maciej |
+| `barnabas` | St. Barnabas | św. Barnaba |
 
 ### Additional saints
 
@@ -244,3 +263,9 @@ Each person has a separate painted and graphic wallpaper in all four display siz
 | `moscati` | St. Giuseppe Moscati | św. Józef Moscati |
 | `popiel` | Bl. Jerzy Popiełuszko | bł. ks. Jerzy Popiełuszko |
 | `sopocko` | Bl. Michał Sopoćko | bł. ks. Michał Sopoćko |
+
+## Gallery categories
+
+[Category manifest](categories.json) version 1 supplies the filter order, stable IDs and localized names. The clients add “All” themselves. Entries in the [image catalog](manifest.json) belong to their primary category and to any additional groups that name their base ID in `include`. Both styles share memberships. For example, Peter belongs to Saints and Apostles and counts once per style in All. The Parish filter keeps the original `community` ID. Provide English as the fallback language.
+
+Keep the installer’s offline copy alongside its image catalog. Clients can still display images when the category download fails. The files on a rosary are unaffected by category changes.

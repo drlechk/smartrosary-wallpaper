@@ -4,7 +4,9 @@ Use the [source index](index.json) to find a wallpaper by its catalog ID. Remove
 
 When adding a motif, save the original artwork here at its original resolution before generating display crops. Keep the existing sources, add the paths to the index and record the SHA-256 digest of each new file in [SHA256SUMS](SHA256SUMS). Run `python3 Originals/check.py` from the repository root before publishing. The check compares all display catalogs with the index and verifies every source file against its checksum.
 
-The [round Marian paintings](Mary/Round/) are individual square sources. For IDs with a file in that folder, scale the entire painting to 240 × 240 and 466 × 466. Keep the original sheets for the rectangular and graphic versions. These AI-assisted extensions add foreground below the figures and shrines to keep the scene visible inside a circular display.
+For Fátima, Guadalupe, Częstochowa, Međugorje, Neviges, Gietrzwałd, La Salette, Lourdes and Divine Mercy, use the new paired masters listed first in the index. The left square is painted and the right square is graphic. The original, uncropped square is also suitable for the circular Marian pictures on the landing page. Earlier sources remain archived below.
+
+The [round Marian paintings](Mary/Round/) supply the landing page header independently of the device exports. Use the first matching round original in the index. Keep earlier versions for reference. The latest four mystery pairs use the same painted-left layout. Each new apostle sheet has three painted portraits above the corresponding graphic portraits.
 
 These are the available source sheets at their generated resolution before cropping for the displays. On two-row sheets the painted illustrations are on top, the graphic illustrations below. The file names give the motif IDs from left to right. A wide sheet is an alternative landscape source. In the mixed Frassati sheet, use the separate Sheshan pair for the final wallpaper, painted on the left and graphic on the right.
 

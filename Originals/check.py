@@ -34,3 +34,16 @@ for name in sorted(sources):
     if hashlib.sha256((HERE / name).read_bytes()).hexdigest() != checksums[name]:
         raise SystemExit(f"Changed original: {name}")
 print(f"Verified {len(subjects)} subjects and {len(sources)} original files.")
+
+groups = json.loads((HERE.parent / "categories.json").read_text())
+assert groups["version"] == 1
+ids = set()
+for group in groups["categories"]:
+    key = group["id"]
+    assert key and key not in ids and key != "all" and group["names"]["en"]
+    ids.add(key)
+    includes = group.get("include", [])
+    assert len(set(includes)) == len(includes) and set(includes) <= subjects, key
+for size, entries in catalog.items():
+    assert all(row["category"] in ids for row in entries), size
+print(f"Verified {len(ids)} categories.")
