@@ -44,3 +44,7 @@ Also verify that each manifest URL points to a committed PNG file.
 ## License and credits
 
 Credit **SmartRosary and its contributors**. Noncommercial forks and changes are permitted with attribution. See [LICENSE](LICENSE) and [third-party credits and dependencies](README-LICENSES.md).
+
+## Gallery
+
+Each display catalog includes painted and graphic versions of nine devotional images and four mystery groups. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The suffix `-graphic` identifies the graphic variant. The additional shrines are Neviges, Gietrzwałd, La Salette and Lourdes. These optional choices leave the five Quick Start defaults intact. The 466-pixel directory retains the two historic filename aliases for older clients.
