@@ -26,6 +26,9 @@
   "andes": [
     "Saints/hurtado-andes-dulce.png"
   ],
+  "andrew": [
+    "Saints/andrew-james-john.png"
+  ],
   "anthony": [
     "Saints/benedict-francis-anthony.png"
   ],
@@ -55,6 +58,15 @@
   "baptism": [
     "Jesus/nativity-carpenter-baptism.png"
   ],
+  "barnabas": [
+    "Saints/simon-matthias-barnabas.png"
+  ],
+  "barthol": [
+    "Saints/philip-barthol-thomas.png"
+  ],
+  "bashir": [
+    "Martyrs/hamel-bashir-bhatti.png"
+  ],
   "beauraing": [
     "Mary/banneux-beauraing-pontmain.png",
     "Mary/Round/beauraing.png"
@@ -67,6 +79,9 @@
   ],
   "bessette": [
     "Saints/bessette-drexel-cope.png"
+  ],
+  "bhatti": [
+    "Martyrs/hamel-bashir-bhatti.png"
   ],
   "blood": [
     "Jesus/sacred-blood-holyname.png"
@@ -98,6 +113,9 @@
   ],
   "catherine": [
     "Saints/clare-catherine-avila.png"
+  ],
+  "cecilia": [
+    "Martyrs/stephen-lawrence-cecilia.png"
   ],
   "champion": [
     "Mary/cartago-quebec-champion.png",
@@ -205,6 +223,9 @@
   "gabriel": [
     "Saints/vianney-gemma-gabriel.png"
   ],
+  "ganni": [
+    "Martyrs/leonella-ganni-santoro.png"
+  ],
   "gemma": [
     "Saints/vianney-gemma-gabriel.png"
   ],
@@ -242,6 +263,9 @@
   "guanella": [
     "Saints/orione-guanella-moscati.png"
   ],
+  "hamel": [
+    "Martyrs/hamel-bashir-bhatti.png"
+  ],
   "harissa": [
     "Mary/kibeho-algiers-harissa.png",
     "Mary/Round/harissa.png"
@@ -270,6 +294,12 @@
   "jadwiga": [
     "Saints/adalbert-jadwiga-stanislaus.png"
   ],
+  "james": [
+    "Saints/andrew-james-john.png"
+  ],
+  "jamesless": [
+    "Saints/matthew-jamesless-jude.png"
+  ],
   "jezus": [
     "Jesus/jezus-pair.png",
     "Mixed/jezus-fatima-medjugorje-wide.png",
@@ -277,6 +307,9 @@
   ],
   "joan": [
     "Saints/hildegard-joan-ignatius.png"
+  ],
+  "john": [
+    "Saints/andrew-james-john.png"
   ],
   "john23": [
     "Saints/john23-paul6-romero.png"
@@ -294,6 +327,9 @@
   ],
   "jp2": [
     "Saints/acutis-jp2-faustina.png"
+  ],
+  "jude": [
+    "Saints/matthew-jamesless-jude.png"
   ],
   "kalwaria": [
     "Mary/zarvany-levoca-kalwaria.png"
@@ -339,6 +375,12 @@
     "Mary/velankanni-lavang-manaoag.png",
     "Mary/Round/lavang.png"
   ],
+  "lawrence": [
+    "Martyrs/stephen-lawrence-cecilia.png"
+  ],
+  "leonella": [
+    "Martyrs/leonella-ganni-santoro.png"
+  ],
   "lepuy": [
     "Mary/paris-lepuy-rocamadour.png",
     "Mary/Round/lepuy.png"
@@ -346,6 +388,69 @@
   "levoca": [
     "Mary/zarvany-levoca-kalwaria.png",
     "Mary/Round/levoca.png"
+  ],
+  "libya01": [
+    "Martyrs/libya01-libya02-libya03.png"
+  ],
+  "libya02": [
+    "Martyrs/libya01-libya02-libya03.png"
+  ],
+  "libya03": [
+    "Martyrs/libya01-libya02-libya03.png"
+  ],
+  "libya04": [
+    "Martyrs/libya04-libya05-libya06.png"
+  ],
+  "libya05": [
+    "Martyrs/libya04-libya05-libya06.png"
+  ],
+  "libya06": [
+    "Martyrs/libya04-libya05-libya06.png"
+  ],
+  "libya07": [
+    "Martyrs/libya07-libya08-libya09.png"
+  ],
+  "libya08": [
+    "Martyrs/libya07-libya08-libya09.png"
+  ],
+  "libya09": [
+    "Martyrs/libya07-libya08-libya09.png"
+  ],
+  "libya10": [
+    "Martyrs/libya10-libya11-libya12.png"
+  ],
+  "libya11": [
+    "Martyrs/libya10-libya11-libya12.png"
+  ],
+  "libya12": [
+    "Martyrs/libya10-libya11-libya12.png"
+  ],
+  "libya13": [
+    "Martyrs/libya13-libya14-libya15.png"
+  ],
+  "libya14": [
+    "Martyrs/libya13-libya14-libya15.png"
+  ],
+  "libya15": [
+    "Martyrs/libya13-libya14-libya15.png"
+  ],
+  "libya16": [
+    "Martyrs/libya16-libya17-libya18.png"
+  ],
+  "libya17": [
+    "Martyrs/libya16-libya17-libya18.png"
+  ],
+  "libya18": [
+    "Martyrs/libya16-libya17-libya18.png"
+  ],
+  "libya19": [
+    "Martyrs/libya19-libya20-libya21.png"
+  ],
+  "libya20": [
+    "Martyrs/libya19-libya20-libya21.png"
+  ],
+  "libya21": [
+    "Martyrs/libya19-libya20-libya21.png"
   ],
   "lichen": [
     "Mary/knock-montserrat-lichen.png"
@@ -404,6 +509,12 @@
   ],
   "mariazell": [
     "Mary/mariazell-einsiedeln-altoet.png"
+  ],
+  "matthew": [
+    "Saints/matthew-jamesless-jude.png"
+  ],
+  "matthias": [
+    "Saints/simon-matthias-barnabas.png"
   ],
   "mazzarello": [
     "Saints/goretti-mazzarello-savio.png"
@@ -477,6 +588,9 @@
   "peterrot": [
     "Saints/peterrot-longo-maloyan.png"
   ],
+  "philip": [
+    "Saints/philip-barthol-thomas.png"
+  ],
   "pio": [
     "Saints/pio-teresa-kolbe.png"
   ],
@@ -530,6 +644,9 @@
   "sacred": [
     "Jesus/sacred-blood-holyname.png"
   ],
+  "santoro": [
+    "Martyrs/leonella-ganni-santoro.png"
+  ],
   "savio": [
     "Saints/goretti-mazzarello-savio.png"
   ],
@@ -547,6 +664,9 @@
     "Mary/vilnius-siluva-mariabist.png",
     "Mary/Round/siluva.png"
   ],
+  "simon": [
+    "Saints/simon-matthias-barnabas.png"
+  ],
   "sopocko": [
     "Saints/sopocko-without-halo.png",
     "Saints/sopocko-pair.png"
@@ -562,6 +682,9 @@
   ],
   "stein": [
     "Saints/stein-chmiel-raphael.png"
+  ],
+  "stephen": [
+    "Martyrs/stephen-lawrence-cecilia.png"
   ],
   "sydney": [
     "Mary/walsingham-sydney-zaragoza.png",
@@ -579,6 +702,9 @@
   ],
   "therese": [
     "Saints/bernadette-therese-bosco.png"
+  ],
+  "thomas": [
+    "Saints/philip-barthol-thomas.png"
   ],
   "thresia": [
     "Saints/alphonsa-thresia-euphrasia.png"
@@ -625,41 +751,5 @@
   "zeitoun": [
     "Mary/nazareth-carmel-zeitoun.png",
     "Mary/Round/zeitoun.png"
-  ],
-  "andrew": [
-    "Saints/andrew-james-john.png"
-  ],
-  "james": [
-    "Saints/andrew-james-john.png"
-  ],
-  "john": [
-    "Saints/andrew-james-john.png"
-  ],
-  "philip": [
-    "Saints/philip-barthol-thomas.png"
-  ],
-  "barthol": [
-    "Saints/philip-barthol-thomas.png"
-  ],
-  "thomas": [
-    "Saints/philip-barthol-thomas.png"
-  ],
-  "matthew": [
-    "Saints/matthew-jamesless-jude.png"
-  ],
-  "jamesless": [
-    "Saints/matthew-jamesless-jude.png"
-  ],
-  "jude": [
-    "Saints/matthew-jamesless-jude.png"
-  ],
-  "simon": [
-    "Saints/simon-matthias-barnabas.png"
-  ],
-  "matthias": [
-    "Saints/simon-matthias-barnabas.png"
-  ],
-  "barnabas": [
-    "Saints/simon-matthias-barnabas.png"
   ]
 }

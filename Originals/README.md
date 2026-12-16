@@ -101,3 +101,5 @@ Use the following pairs without halos for all four displays. The painted portrai
 - [Chiara Luce Badano](Saints/chiara-without-halo.png)
 - [Jerzy Popiełuszko](Saints/popiel-without-halo.png)
 - [Michał Sopoćko](Saints/sopocko-without-halo.png)
+
+The ten [martyr sheets](Martyrs/) each have three painted images above three graphic images. Read the IDs in each file name from left to right. The seven Libya sheets cover libya01 through libya21. These are artistic commemorations. See [credits and sources](../README-LICENSES.md).

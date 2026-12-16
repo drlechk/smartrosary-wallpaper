@@ -269,3 +269,9 @@ Each person has a separate painted and graphic wallpaper in all four display siz
 [Category manifest](categories.json) version 1 supplies the filter order, stable IDs and localized names. The clients add “All” themselves. Entries in the [image catalog](manifest.json) belong to their primary category and to any additional groups that name their base ID in `include`. Both styles share memberships. For example, Peter belongs to Saints and Apostles and counts once per style in All. The Parish filter keeps the original `community` ID. Provide English as the fallback language.
 
 Keep the installer’s offline copy alongside its image catalog. Clients can still display images when the category download fails. The files on a rosary are unaffected by category changes.
+
+## Martyrs
+
+The [Martyrs category](categories.json) includes earlier portraits through the shared category index. New pairs depict Stephen, Lawrence, Cecilia, Jacques Hamel, Akash Bashir, Shahbaz Bhatti, Leonella Sgorbati, Ragheed Ganni, Andrea Santoro and the [21 martyrs of Libya](https://press.vatican.va/content/francesco/en/speeches/2023/may/documents/20230511-patriarca-tawadrosii.html). Search by name or by 2015 to find the Libyan group. The category commemorates their witness and does not imply a particular stage of canonization.
+
+Missing a saint? [Suggest a wallpaper in a public GitHub issue](https://github.com/drlechk/smartrosary-wallpaper/issues/new?title=Wallpaper%20request%3A%20). Please include the name and any identifying attributes, without personal prayer requests.
