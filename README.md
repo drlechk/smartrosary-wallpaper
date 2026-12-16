@@ -281,3 +281,13 @@ Missing a saint? [Suggest a wallpaper in a public GitHub issue](https://github.c
 The optional `infoUrl` in [manifest.json](manifest.json) links to a publicly available Vatican profile or article. Set `infoGroup` to true for a shared account of several people. Use the same values for both styles and all four sizes, and mirror them in the installer catalog. Verify the destination and identity before publication. Source languages vary. The gallery displays a language code, opens a new tab only on request, and never embeds third-party content.
 
 The [Dicastery for the Causes of Saints](https://www.causesanti.va/it/search-saint.html), [Vatican News](https://www.vaticannews.va/en/saints.html) and the [Holy See](https://www.vatican.va/) are external sources. A reference does not indicate endorsement or establish canonical status.
+
+## Landing page slideshow
+
+The published gallery manifest also supplies the header. Add a normal wallpaper entry to reach the next page load after the GitHub cache refreshes. The landing page groups Jesus, Mary (including `pmkdus`) and saints (including apostles and martyrs). It shows the painted version once per subject, or the graphic version if it is the only one available. Mysteries and unrelated community logos stay in the gallery.
+
+Put optional `hero` metadata on the painted **466** row only. The other sizes and firmware packages need no copies. Each `text` language has an array containing the emphasized heading and a short original prayer. An optional third value of `","` joins the heading to the opening. Use de, pl, en, fr, es and pt. Keep local grammatical forms, especially Polish. The site falls back to the localized catalog name and a category prayer for missing translations.
+
+* Marian entries can include `place` and an ISO two-letter `country`. Keep dedicated circular crops in [hero](hero) and source art in [Originals](Originals). The optional `image` is a relative WebP URL with a content hash. The device PNG is the default.
+* Use `gender` (m or f) with unprefixed saint names and `blessed` for beatified people. Use `memorial` for a remembrance without claiming a canonical title. Without an explicit status the site uses the catalog name as supplied.
+* Set `hero` to false to opt an entry out. Validate with `python3 Originals/check.py`. The installer mirror needs only device data, not header copy or WebP files.

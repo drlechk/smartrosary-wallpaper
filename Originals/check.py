@@ -47,3 +47,21 @@ for group in groups["categories"]:
 for size, entries in catalog.items():
     assert all(row["category"] in ids for row in entries), size
 print(f"Verified {len(ids)} categories.")
+
+# Hero copy is optional. Validate any supplied text and dedicated crops.
+import re
+for row in catalog["466"]:
+    meta = row.get("hero")
+    if meta is None or meta is False:
+        continue
+    for lang, parts in meta.get("text", {}).items():
+        assert isinstance(parts, list) and len(parts) in (2, 3), (row["id"], lang)
+        assert all(isinstance(s, str) and s.strip() for s in parts)
+        assert len(parts) == 2 or parts[2] == ","
+    if "country" in meta:
+        assert re.fullmatch("[A-Z]{2}", meta["country"])
+    if "image" in meta:
+        path, digest = meta["image"].split("?v=")
+        assert re.fullmatch(r"hero/[a-zA-Z0-9_-]+\.webp", path)
+        assert hashlib.sha256((HERE.parent/path).read_bytes()).hexdigest()[:10] == digest, path
+print("Verified slideshow copy and header images.")
