@@ -47,9 +47,9 @@ Credit **SmartRosary and its contributors**. Noncommercial forks and changes are
 
 ## Gallery
 
-See [Originals](Originals/README.md) for the full-resolution sheets and checksums. The catalog includes the optional `category` (`mary` or `saints`), short `name` and language-specific `names` fields. Saint names include the localized title. The original `label` remains available to older clients.
+See [Originals](Originals/README.md) for the full-resolution sheets and checksums. The catalog includes an explicit `category` for every wallpaper (`mary`, `jesus`, `mysteries`, `saints` or `community`). Optional fields include a short `name` and language-specific `names` fields. Saint names include the localized title. The original `label` remains available to older clients.
 
-Each display catalog includes painted and graphic versions of 55 Marian sites, Divine Mercy, four mystery groups and 55 saints. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The modern portraits include St. Carlo Acutis, St. John Paul II, St. Faustina Kowalska, St. Bernadette Soubirous, St. Thérèse of Lisieux, St. John Bosco, St. Padre Pio, St. Teresa of Calcutta and St. Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The original Marian collection includes Fátima, Guadalupe, Częstochowa, Međugorje, Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
+Each display catalog includes painted and graphic versions of 55 Marian sites, 25 images of Jesus including Divine Mercy, four mystery groups and 55 saints. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The modern portraits include St. Carlo Acutis, St. John Paul II, St. Faustina Kowalska, St. Bernadette Soubirous, St. Thérèse of Lisieux, St. John Bosco, St. Padre Pio, St. Teresa of Calcutta and St. Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The original Marian collection includes Fátima, Guadalupe, Częstochowa, Međugorje, Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
 
 
 ### Marian sites around the world
@@ -168,3 +168,34 @@ The gallery also includes 15 earlier saints. Each has a painted and a graphic ve
 | `adalbert` | St. Adalbert of Prague | św. Wojciech |
 | `jadwiga` | St. Jadwiga of Poland | św. Jadwiga Królowa |
 | `stanislaus` | St. Stanislaus of Kraków | św. Stanisław ze Szczepanowa |
+
+### Jesus
+
+The existing Divine Mercy image keeps its ID `jezus`. These 24 additional images take inspiration from the [Sacred Heart](https://www.usccb.org/prayers/litany-sacred-heart-jesus), [Precious Blood](https://www.usccb.org/prayers/litany-most-precious-blood) and [Holy Name](https://www.usccb.org/prayers/litany-holy-name-jesus) litanies. Related invocations share a scene. Each image has painted and graphic versions.
+
+| ID | English | Polish |
+| --- | --- | --- |
+| `sacred` | Sacred Heart of Jesus | Najświętsze Serce Jezusa |
+| `blood` | Precious Blood of Jesus | Najdroższa Krew Jezusa |
+| `holyname` | Holy Name of Jesus | Najświętsze Imię Jezus |
+| `king` | Christ the King | Chrystus Król |
+| `peace` | Prince of Peace | Książę Pokoju |
+| `shepherd` | Good Shepherd | Dobry Pasterz |
+| `gethsemane` | Jesus in Gethsemane | Jezus w Ogrójcu |
+| `eccehomo` | Ecce Homo | Ecce Homo |
+| `cross` | Jesus carries the cross | Jezus niesie krzyż |
+| `risen` | The risen Christ | Zmartwychwstały |
+| `ascension` | Ascension | Wniebowstąpienie Pańskie |
+| `bread` | Bread of Life | Chleb życia |
+| `light` | Light of the World | Światłość świata |
+| `teacher` | Jesus the Teacher | Jezus Nauczyciel |
+| `healer` | Jesus the Healer | Jezus Uzdrowiciel |
+| `nativity` | Nativity | Narodzenie Jezusa |
+| `carpenter` | Jesus in Nazareth | Jezus w Nazarecie |
+| `baptism` | Baptism of Jesus | Chrzest Jezusa |
+| `priest` | Christ the eternal High Priest | Chrystus, Wieczny Kapłan |
+| `eucharist` | Jesus in the Eucharist | Jezus w Eucharystii |
+| `vine` | The true vine | Prawdziwy krzew winny |
+| `comfort` | Comfort of the afflicted | Pociecha strapionych |
+| `well` | Fountain of Life | Źródło życia |
+| `pantocrat` | Christ Pantocrator | Chrystus Pantokrator |
