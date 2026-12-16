@@ -47,7 +47,7 @@ Credit **SmartRosary and its contributors**. Noncommercial forks and changes are
 
 ## Gallery
 
-See [Originals](Originals/README.md) for the full-resolution sheets and checksums. The catalog includes an explicit `category` for every wallpaper (`mary`, `jesus`, `mysteries`, `saints` or `community`). Optional fields include a short `name` and language-specific `names` fields. Saint names include the localized title. The original `label` remains available to older clients.
+See [Originals](Originals/README.md) for the full-resolution sheets and checksums. The catalog includes an explicit `category` for every wallpaper from [categories.json](categories.json). Optional fields include a short `name` and language-specific `names` fields. Saint names include the localized title. The original `label` remains available to older clients.
 
 Each display catalog includes painted and graphic versions of 55 Marian sites, 25 images of Jesus including Divine Mercy, four mystery groups, 102 saints and three beatified people. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The modern portraits include St. Carlo Acutis, St. John Paul II, St. Faustina Kowalska, St. Bernadette Soubirous, St. Thérèse of Lisieux, St. John Bosco, St. Padre Pio, St. Teresa of Calcutta and St. Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The original Marian collection includes Fátima, Guadalupe, Częstochowa, Međugorje, Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
 
@@ -268,7 +268,7 @@ Each person has a separate painted and graphic wallpaper in all four display siz
 
 [Category manifest](categories.json) version 1 supplies the filter order, stable IDs and localized names. The clients add “All” themselves. Entries in the [image catalog](manifest.json) belong to their primary category and to any additional groups that name their base ID in `include`. Both styles share memberships. For example, Peter belongs to Saints and Apostles and counts once per style in All. The Parish filter keeps the original `community` ID. Provide English as the fallback language.
 
-Keep the installer’s offline copy alongside its image catalog. Clients can still display images when the category download fails. The files on a rosary are unaffected by category changes.
+The USB gallery loads both manifests and the selected device images directly from this repository. Only the two fixed Quick Start styles and their previews ship with the installer. The files on a rosary are unaffected by category changes.
 
 ## Martyrs
 
@@ -278,7 +278,7 @@ Missing a saint? [Suggest a wallpaper in a public GitHub issue](https://github.c
 
 ## Official profiles
 
-The optional `infoUrl` in [manifest.json](manifest.json) links to a publicly available Vatican profile or article. Set `infoGroup` to true for a shared account of several people. Use the same values for both styles and all four sizes, and mirror them in the installer catalog. Verify the destination and identity before publication. Source languages vary. The gallery displays a language code, opens a new tab only on request, and never embeds third-party content.
+The optional `infoUrl` in [manifest.json](manifest.json) links to a publicly available Vatican profile or article. Set `infoGroup` to true for a shared account of several people. Use the same values for both styles and all four sizes, and keep them in the online catalog. Verify the destination and identity before publication. Source languages vary. The gallery displays a language code, opens a new tab only on request, and never embeds third-party content.
 
 The [Dicastery for the Causes of Saints](https://www.causesanti.va/it/search-saint.html), [Vatican News](https://www.vaticannews.va/en/saints.html) and the [Holy See](https://www.vatican.va/) are external sources. A reference does not indicate endorsement or establish canonical status.
 
@@ -290,4 +290,31 @@ Put optional `hero` metadata on the painted **466** row only. The other sizes an
 
 * Marian entries can include `place` and an ISO two-letter `country`. Keep dedicated circular crops in [hero](hero) and source art in [Originals](Originals). The optional `image` is a relative WebP URL with a content hash. The device PNG is the default.
 * Use `gender` (m or f) with unprefixed saint names and `blessed` for beatified people. Use `memorial` for a remembrance without claiming a canonical title. Without an explicit status the site uses the catalog name as supplied.
-* Set `hero` to false to opt an entry out. Validate with `python3 Originals/check.py`. The installer mirror needs only device data, not header copy or WebP files.
+* Set `hero` to false to opt an entry out. Validate with `python3 Originals/check.py`. The USB installer loads the gallery directly and keeps only Quick Start previews and packages locally.
+
+## Patron saints and angels
+
+The gallery contains 18 national patronage scenes. Each is a separate subject with a flag and a local landmark. Countries can have several patrons. The table gives one example per country and links to the source for that choice. Michael also has a separate archangel portrait. All entries come in painted and graphic styles.
+
+| ID | Country and patron | Source |
+|---|---|---|
+| `patpl` | Poland · St. Stanislaus of Kraków | [Reference](https://www.vatican.va/archive/aas/documents/AAS-71-1979-ocr.pdf#page=710) |
+| `patde` | Germany · St. Michael the Archangel | [Reference](https://www2.bistum-augsburg.de/heilige-des-tages/kalender/michael_id754355) |
+| `patit` | Italy · St. Francis of Assisi | [Reference](https://www.chiesacattolica.it/wp-content/uploads/sites/31/2022/09/05/VersoAssisi_Sussidio.pdf#page=9) |
+| `patfr` | France · St. Joan of Arc (secondary patron) | [Reference](https://eglise.catholique.fr/espace-presse/communiques-de-presse/369093-fete-de-lassomption/) |
+| `pates` | Spain · St. James the Greater | [Reference](https://www.conferenciaepiscopal.es/wp-content/uploads/2025/12/WEB_CLP-2025-2026.pdf#page=253) |
+| `patpt` | Portugal · Immaculate Conception | [Reference](https://www.patriarcado-lisboa.pt/site/index.php?id=13915) |
+| `patie` | Ireland · St. Patrick | [Reference](https://www.catholicbishops.ie/2018/03/16/saint-patrick-patron-saint-of-ireland/) |
+| `patat` | Austria · St. Leopold III | [Reference](https://www.erzdioezese-wien.at/pages/pfarren/9337/mitteilungenseelsorgeraum/heilige/hlleopold) |
+| `pathu` | Hungary · St. Stephen of Hungary | [Reference](https://www.vatican.va/content/john-paul-ii/en/letters/1978/documents/hf_jp-ii_let_19781202_vescovi-ungheria.html) |
+| `patmx` | Mexico · Our Lady of Guadalupe | [Reference](https://www.vatican.va/content/john-paul-ii/es/angelus/1992/documents/hf_jp-ii_ang_19920126.html) |
+| `patbr` | Brazil · Our Lady of Aparecida | [Reference](https://www.cnbb.org.br/padroeira-do-brasil-2/) |
+| `patar` | Argentina · Our Lady of Luján | [Reference](https://episcopado.org/assetsweb/cont/4666/entronizacion_del_mosaico_de_nuestra_senora_de_lujan_en_los_jardines_vaticanos._090925.pdf#page=1) |
+| `patus` | United States · Immaculate Conception | [Reference](https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/proper-calendar) |
+| `patca` | Canada · St. Joseph | [Reference](https://www.vatican.va/content/john-paul-ii/en/speeches/1994/march/documents/hf_jp-ii_spe_19940318_scuole-cattoliche-toronto.pdf#page=2) |
+| `patco` | Colombia · Our Lady of Chiquinquirá | [Reference](https://www.cec.org.co/jurisdicciones/di%C3%B3cesis/di%C3%B3cesis-de-chiquinquir%C3%A1) |
+| `patph` | Philippines · Immaculate Conception | [Reference](https://cbcpnews.net/cbcpnews/wp-content/uploads/2023/12/CBCP-Monitor-Vol-26-No-11-WEB.pdf#page=14) |
+| `patin` | India · St. Francis Xavier | [Reference](https://www.archdioceseofhyderabad.org/downloads/ordo/Archdiocese-Hyderabad--ORDO-TCBC-2025-26.pdf#page=52) |
+| `patng` | Nigeria · Our Lady Queen of Nigeria | [Reference](https://lagosarchdiocese.org/thursday-october-1-2026-our-lady-queen-patroness-of-nigeria-solemnity/) |
+
+The [three archangels](https://www.vaticannews.va/en/saints/09/29.html) are Michael (`angelm`), Gabriel (`angelg`) and Raphael (`angelr`). The IDs `gabriel` and `raphael` remain reserved for the existing portraits of St. Gabriel of Our Lady of Sorrows and St. Raphael Kalinowski.

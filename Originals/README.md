@@ -103,3 +103,5 @@ Use the following pairs without halos for all four displays. The painted portrai
 - [Michał Sopoćko](Saints/sopocko-without-halo.png)
 
 The ten [martyr sheets](Martyrs/) each have three painted images above three graphic images. Read the IDs in each file name from left to right. The seven Libya sheets cover libya01 through libya21. These are artistic commemorations. See [credits and sources](../README-LICENSES.md).
+
+The [Patrons](Patrons/) and [Angels](Angels/) masters each contain three painted squares on top and the matching graphic versions below. The file names list the IDs from left to right. The national flag and local setting distinguish a patronage scene from a general portrait.

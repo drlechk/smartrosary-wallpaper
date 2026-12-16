@@ -29,6 +29,15 @@
   "andrew": [
     "Saints/andrew-james-john.png"
   ],
+  "angelg": [
+    "Angels/angelm-angelg-angelr.png"
+  ],
+  "angelm": [
+    "Angels/angelm-angelg-angelr.png"
+  ],
+  "angelr": [
+    "Angels/angelm-angelg-angelr.png"
+  ],
   "anthony": [
     "Saints/benedict-francis-anthony.png"
   ],
@@ -569,6 +578,60 @@
   "paris": [
     "Mary/paris-lepuy-rocamadour.png",
     "Mary/Round/paris.png"
+  ],
+  "patar": [
+    "Patrons/patmx-patbr-patar.png"
+  ],
+  "patat": [
+    "Patrons/patie-patat-pathu.png"
+  ],
+  "patbr": [
+    "Patrons/patmx-patbr-patar.png"
+  ],
+  "patca": [
+    "Patrons/patus-patca-patco.png"
+  ],
+  "patco": [
+    "Patrons/patus-patca-patco.png"
+  ],
+  "patde": [
+    "Patrons/patpl-patde-patit.png"
+  ],
+  "pates": [
+    "Patrons/patfr-pates-patpt.png"
+  ],
+  "patfr": [
+    "Patrons/patfr-pates-patpt.png"
+  ],
+  "pathu": [
+    "Patrons/patie-patat-pathu.png"
+  ],
+  "patie": [
+    "Patrons/patie-patat-pathu.png"
+  ],
+  "patin": [
+    "Patrons/patph-patin-patng.png"
+  ],
+  "patit": [
+    "Patrons/patpl-patde-patit.png"
+  ],
+  "patmx": [
+    "Patrons/patmx-patbr-patar.png"
+  ],
+  "patng": [
+    "Patrons/patph-patin-patng.png"
+  ],
+  "patph": [
+    "Patrons/patph-patin-patng.png"
+  ],
+  "patpl": [
+    "Patrons/patpl-patde-patit.png"
+  ],
+  "patpt": [
+    "Patrons/patfr-pates-patpt.png"
+  ],
+  "patus": [
+    "Patrons/patus-patca-patco.png"
   ],
   "paul": [
     "Saints/joseph-peter-paul.png"

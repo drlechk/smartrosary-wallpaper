@@ -116,6 +116,30 @@
       ]
     },
     {
+      "id": "patrons",
+      "names": {
+        "en": "Patron saints",
+        "de": "Schutzpatronen",
+        "pl": "Patroni krajów",
+        "fr": "Saints patrons",
+        "es": "Santos patronos",
+        "pt": "Padroeiros",
+        "it": "Santi patroni"
+      }
+    },
+    {
+      "id": "angels",
+      "names": {
+        "en": "Angels",
+        "de": "Engel",
+        "pl": "Aniołowie",
+        "fr": "Anges",
+        "es": "Ángeles",
+        "pt": "Anjos",
+        "it": "Angeli"
+      }
+    },
+    {
       "id": "community",
       "names": {
         "en": "Parish",

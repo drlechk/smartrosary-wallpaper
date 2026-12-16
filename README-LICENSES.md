@@ -20,3 +20,5 @@ The [38 modern portraits](README.md#modern-portraits) and the revised Way of the
 The illustrations of [Jerzy Popiełuszko](https://www.causesanti.va/it/santi-e-beati/jerzy-popieluszko.html) and [Michał Sopoćko](https://www.causesanti.va/it/santi-e-beati/michal-sopocko.html) use the portraits published by the Dicastery for the Causes of Saints as likeness references. Only the generated artwork is included.
 
 The [martyr sheets](Originals/Martyrs/) are AI-generated devotional interpretations. Faces, clothes and settings are illustrative. No historical likeness is claimed. The names for Libya follow the [published list, page 3](https://www.katholische-sonntagszeitung.de/epaper/sources/665f1d7b25a9d.pdf#page=3). See also the [address to Pope Tawadros II](https://press.vatican.va/content/francesco/en/speeches/2023/may/documents/20230511-patriarca-tawadrosii.html).
+
+The [national patrons](Originals/Patrons/) and [archangels](Originals/Angels/) are AI-generated devotional illustrations. Flags, local landmarks and iconographic details are artistic interpretations. The linked ecclesiastical sources document the subjects and supply no artwork.
