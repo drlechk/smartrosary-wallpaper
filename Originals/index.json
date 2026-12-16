@@ -1,0 +1,442 @@
+{
+  "acutis": [
+    "Saints/acutis-jp2-faustina.png"
+  ],
+  "adalbert": [
+    "Saints/adalbert-jadwiga-stanislaus.png"
+  ],
+  "akita": [
+    "Mixed/frassati-akita-sheshan.png"
+  ],
+  "albertus": [
+    "Saints/aquinas-dominic-albertus.png"
+  ],
+  "algiers": [
+    "Mary/kibeho-algiers-harissa.png"
+  ],
+  "altoet": [
+    "Mary/mariazell-einsiedeln-altoet.png"
+  ],
+  "anthony": [
+    "Saints/benedict-francis-anthony.png"
+  ],
+  "aparecida": [
+    "Mary/aparecida-lujan-elcobre.png"
+  ],
+  "aquinas": [
+    "Saints/aquinas-dominic-albertus.png"
+  ],
+  "ascension": [
+    "Jesus/risen-ascension-bread.png"
+  ],
+  "augustine": [
+    "Saints/magdalene-augustine-nicholas.png"
+  ],
+  "avila": [
+    "Saints/clare-catherine-avila.png"
+  ],
+  "bakhita": [
+    "Saints/bakhita-lwanga-porres.png"
+  ],
+  "banneux": [
+    "Mary/banneux-beauraing-pontmain.png"
+  ],
+  "baptism": [
+    "Jesus/nativity-carpenter-baptism.png"
+  ],
+  "beauraing": [
+    "Mary/banneux-beauraing-pontmain.png"
+  ],
+  "benedict": [
+    "Saints/benedict-francis-anthony.png"
+  ],
+  "bernadette": [
+    "Saints/bernadette-therese-bosco.png"
+  ],
+  "blood": [
+    "Jesus/sacred-blood-holyname.png"
+  ],
+  "bobola": [
+    "Saints/rita-bobola-kinga.png"
+  ],
+  "bosco": [
+    "Saints/bernadette-therese-bosco.png"
+  ],
+  "bread": [
+    "Jesus/risen-ascension-bread.png"
+  ],
+  "cabrini": [
+    "Saints/neumann-cabrini-seton.png"
+  ],
+  "carmel": [
+    "Mary/nazareth-carmel-zeitoun.png"
+  ],
+  "carpenter": [
+    "Jesus/nativity-carpenter-baptism.png"
+  ],
+  "cartago": [
+    "Mary/cartago-quebec-champion.png"
+  ],
+  "catherine": [
+    "Saints/clare-catherine-avila.png"
+  ],
+  "champion": [
+    "Mary/cartago-quebec-champion.png"
+  ],
+  "charbel": [
+    "Saints/charbel-couderc-eymard.png"
+  ],
+  "chiquin": [
+    "Mary/chiquin-lajas-copacabana.png"
+  ],
+  "chmiel": [
+    "Saints/stein-chmiel-raphael.png"
+  ],
+  "clare": [
+    "Saints/clare-catherine-avila.png"
+  ],
+  "claret": [
+    "Saints/piusx-claret-pallotti.png"
+  ],
+  "comfort": [
+    "Jesus/comfort-well-pantocrat.png"
+  ],
+  "copacabana": [
+    "Mary/chiquin-lajas-copacabana.png"
+  ],
+  "couderc": [
+    "Saints/charbel-couderc-eymard.png"
+  ],
+  "cross": [
+    "Jesus/gethsemane-eccehomo-cross.png"
+  ],
+  "czestochowa": [
+    "Mary/guadalupe-czestochowa-wide.png",
+    "Mary/guadalupe-czestochowa.png"
+  ],
+  "dominic": [
+    "Saints/aquinas-dominic-albertus.png"
+  ],
+  "eccehomo": [
+    "Jesus/gethsemane-eccehomo-cross.png"
+  ],
+  "einsiedeln": [
+    "Mary/mariazell-einsiedeln-altoet.png"
+  ],
+  "elcobre": [
+    "Mary/aparecida-lujan-elcobre.png"
+  ],
+  "eucharist": [
+    "Jesus/priest-eucharist-vine.png"
+  ],
+  "eymard": [
+    "Saints/charbel-couderc-eymard.png"
+  ],
+  "fatima": [
+    "Mixed/jezus-fatima-medjugorje-wide.png",
+    "Mixed/jezus-fatima-medjugorje.png"
+  ],
+  "faustina": [
+    "Saints/acutis-jp2-faustina.png"
+  ],
+  "francis": [
+    "Saints/benedict-francis-anthony.png"
+  ],
+  "frassati": [
+    "Mixed/frassati-akita-sheshan.png"
+  ],
+  "gabriel": [
+    "Saints/vianney-gemma-gabriel.png"
+  ],
+  "gemma": [
+    "Saints/vianney-gemma-gabriel.png"
+  ],
+  "gethsemane": [
+    "Jesus/gethsemane-eccehomo-cross.png"
+  ],
+  "gietrzwald": [
+    "Mary/neviges-gietrzwald-lasalette-lourdes-wide.png",
+    "Mary/neviges-gietrzwald-lasalette-lourdes.png"
+  ],
+  "glorious": [
+    "Mysteries/joyful-luminous-sorrowful-glorious-wide.png",
+    "Mysteries/joyful-luminous-sorrowful-glorious.png"
+  ],
+  "goretti": [
+    "Saints/goretti-mazzarello-savio.png"
+  ],
+  "guadalupe": [
+    "Mary/guadalupe-czestochowa-wide.png",
+    "Mary/guadalupe-czestochowa.png"
+  ],
+  "harissa": [
+    "Mary/kibeho-algiers-harissa.png"
+  ],
+  "healer": [
+    "Jesus/light-teacher-healer.png"
+  ],
+  "hildegard": [
+    "Saints/hildegard-joan-ignatius.png"
+  ],
+  "holyname": [
+    "Jesus/sacred-blood-holyname.png"
+  ],
+  "ignatius": [
+    "Saints/hildegard-joan-ignatius.png"
+  ],
+  "jadwiga": [
+    "Saints/adalbert-jadwiga-stanislaus.png"
+  ],
+  "jezus": [
+    "Mixed/jezus-fatima-medjugorje-wide.png",
+    "Mixed/jezus-fatima-medjugorje.png"
+  ],
+  "joan": [
+    "Saints/hildegard-joan-ignatius.png"
+  ],
+  "joseph": [
+    "Saints/joseph-peter-paul.png"
+  ],
+  "joyful": [
+    "Mysteries/joyful-luminous-sorrowful-glorious-wide.png",
+    "Mysteries/joyful-luminous-sorrowful-glorious.png"
+  ],
+  "jp2": [
+    "Saints/acutis-jp2-faustina.png"
+  ],
+  "kalwaria": [
+    "Mary/zarvany-levoca-kalwaria.png"
+  ],
+  "kibeho": [
+    "Mary/kibeho-algiers-harissa.png"
+  ],
+  "king": [
+    "Jesus/king-peace-shepherd.png"
+  ],
+  "kinga": [
+    "Saints/rita-bobola-kinga.png"
+  ],
+  "kiwamir": [
+    "Mary/yama-kiwamir-meryemana.png"
+  ],
+  "knock": [
+    "Mary/knock-montserrat-lichen.png"
+  ],
+  "kolbe": [
+    "Saints/pio-teresa-kolbe.png"
+  ],
+  "kolbe41": [
+    "Saints/kolbe41-original-graphic.png",
+    "Saints/kolbe41-original-painted.png",
+    "Saints/kolbe41-round-graphic.png",
+    "Saints/kolbe41-round-painted.png"
+  ],
+  "lajas": [
+    "Mary/chiquin-lajas-copacabana.png"
+  ],
+  "lasalette": [
+    "Mary/neviges-gietrzwald-lasalette-lourdes-wide.png",
+    "Mary/neviges-gietrzwald-lasalette-lourdes.png"
+  ],
+  "lavang": [
+    "Mary/velankanni-lavang-manaoag.png"
+  ],
+  "lepuy": [
+    "Mary/paris-lepuy-rocamadour.png"
+  ],
+  "levoca": [
+    "Mary/zarvany-levoca-kalwaria.png"
+  ],
+  "lichen": [
+    "Mary/knock-montserrat-lichen.png"
+  ],
+  "light": [
+    "Jesus/light-teacher-healer.png"
+  ],
+  "loreto": [
+    "Mary/loreto-pompeii-syracuse.png"
+  ],
+  "lourdes": [
+    "Mary/neviges-gietrzwald-lasalette-lourdes-wide.png",
+    "Mary/neviges-gietrzwald-lasalette-lourdes.png"
+  ],
+  "lujan": [
+    "Mary/aparecida-lujan-elcobre.png"
+  ],
+  "luminous": [
+    "Mysteries/joyful-luminous-sorrowful-glorious-wide.png",
+    "Mysteries/joyful-luminous-sorrowful-glorious.png"
+  ],
+  "lwanga": [
+    "Saints/bakhita-lwanga-porres.png"
+  ],
+  "magdalene": [
+    "Saints/magdalene-augustine-nicholas.png"
+  ],
+  "manaoag": [
+    "Mary/velankanni-lavang-manaoag.png"
+  ],
+  "mariabist": [
+    "Mary/vilnius-siluva-mariabist.png"
+  ],
+  "mariazell": [
+    "Mary/mariazell-einsiedeln-altoet.png"
+  ],
+  "mazzarello": [
+    "Saints/goretti-mazzarello-savio.png"
+  ],
+  "medjugorje": [
+    "Mixed/jezus-fatima-medjugorje-wide.png",
+    "Mixed/jezus-fatima-medjugorje.png"
+  ],
+  "meryemana": [
+    "Mary/yama-kiwamir-meryemana.png"
+  ],
+  "montserrat": [
+    "Mary/knock-montserrat-lichen.png"
+  ],
+  "nativity": [
+    "Jesus/nativity-carpenter-baptism.png"
+  ],
+  "nazareth": [
+    "Mary/nazareth-carmel-zeitoun.png"
+  ],
+  "neumann": [
+    "Saints/neumann-cabrini-seton.png"
+  ],
+  "neviges": [
+    "Mary/neviges-gietrzwald-lasalette-lourdes-wide.png",
+    "Mary/neviges-gietrzwald-lasalette-lourdes.png"
+  ],
+  "nicholas": [
+    "Saints/magdalene-augustine-nicholas.png"
+  ],
+  "pallotti": [
+    "Saints/piusx-claret-pallotti.png"
+  ],
+  "pantocrat": [
+    "Jesus/comfort-well-pantocrat.png"
+  ],
+  "paris": [
+    "Mary/paris-lepuy-rocamadour.png"
+  ],
+  "paul": [
+    "Saints/joseph-peter-paul.png"
+  ],
+  "peace": [
+    "Jesus/king-peace-shepherd.png"
+  ],
+  "peter": [
+    "Saints/joseph-peter-paul.png"
+  ],
+  "pio": [
+    "Saints/pio-teresa-kolbe.png"
+  ],
+  "piusx": [
+    "Saints/piusx-claret-pallotti.png"
+  ],
+  "pmkdus": [
+    "PMK/banner.svg",
+    "PMK/st-maria-in-den-benden.png"
+  ],
+  "pompeii": [
+    "Mary/loreto-pompeii-syracuse.png"
+  ],
+  "pontmain": [
+    "Mary/banneux-beauraing-pontmain.png"
+  ],
+  "porres": [
+    "Saints/bakhita-lwanga-porres.png"
+  ],
+  "priest": [
+    "Jesus/priest-eucharist-vine.png"
+  ],
+  "quebec": [
+    "Mary/cartago-quebec-champion.png"
+  ],
+  "raphael": [
+    "Saints/stein-chmiel-raphael.png"
+  ],
+  "risen": [
+    "Jesus/risen-ascension-bread.png"
+  ],
+  "rita": [
+    "Saints/rita-bobola-kinga.png"
+  ],
+  "rocamadour": [
+    "Mary/paris-lepuy-rocamadour.png"
+  ],
+  "sacred": [
+    "Jesus/sacred-blood-holyname.png"
+  ],
+  "savio": [
+    "Saints/goretti-mazzarello-savio.png"
+  ],
+  "seton": [
+    "Saints/neumann-cabrini-seton.png"
+  ],
+  "shepherd": [
+    "Jesus/king-peace-shepherd.png"
+  ],
+  "sheshan": [
+    "Mary/sheshan.png"
+  ],
+  "siluva": [
+    "Mary/vilnius-siluva-mariabist.png"
+  ],
+  "sorrowful": [
+    "Mysteries/joyful-luminous-sorrowful-glorious-wide.png",
+    "Mysteries/joyful-luminous-sorrowful-glorious.png"
+  ],
+  "stanislaus": [
+    "Saints/adalbert-jadwiga-stanislaus.png"
+  ],
+  "stein": [
+    "Saints/stein-chmiel-raphael.png"
+  ],
+  "sydney": [
+    "Mary/walsingham-sydney-zaragoza.png"
+  ],
+  "syracuse": [
+    "Mary/loreto-pompeii-syracuse.png"
+  ],
+  "teacher": [
+    "Jesus/light-teacher-healer.png"
+  ],
+  "teresa": [
+    "Saints/pio-teresa-kolbe.png"
+  ],
+  "therese": [
+    "Saints/bernadette-therese-bosco.png"
+  ],
+  "velankanni": [
+    "Mary/velankanni-lavang-manaoag.png"
+  ],
+  "vianney": [
+    "Saints/vianney-gemma-gabriel.png"
+  ],
+  "vilnius": [
+    "Mary/vilnius-siluva-mariabist.png"
+  ],
+  "vine": [
+    "Jesus/priest-eucharist-vine.png"
+  ],
+  "walsingham": [
+    "Mary/walsingham-sydney-zaragoza.png"
+  ],
+  "well": [
+    "Jesus/comfort-well-pantocrat.png"
+  ],
+  "yama": [
+    "Mary/yama-kiwamir-meryemana.png"
+  ],
+  "zaragoza": [
+    "Mary/walsingham-sydney-zaragoza.png"
+  ],
+  "zarvany": [
+    "Mary/zarvany-levoca-kalwaria.png"
+  ],
+  "zeitoun": [
+    "Mary/nazareth-carmel-zeitoun.png"
+  ]
+}

@@ -1,0 +1,36 @@
+"""Check source coverage and integrity without downloading or modifying artwork."""
+import hashlib
+import json
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+catalog = json.loads((HERE.parent / "manifest.json").read_text(encoding="utf-8"))
+index = json.loads((HERE / "index.json").read_text(encoding="utf-8"))
+checksums = {}
+for line in (HERE / "SHA256SUMS").read_text(encoding="utf-8").splitlines():
+    digest, filename = line.split("  ", 1)
+    if filename in checksums:
+        raise SystemExit(f"Duplicate checksum for {filename}")
+    checksums[filename] = digest
+
+subjects = {entry["id"].removesuffix("-graphic")
+            for entries in catalog.values() for entry in entries}
+if not subjects or subjects != set(index):
+    raise SystemExit(f"Catalog and original index disagree: {sorted(subjects ^ set(index))}")
+
+referenced = set()
+for subject, files in index.items():
+    if not isinstance(files, list) or not files:
+        raise SystemExit(f"Missing original for {subject}")
+    referenced.update(files)
+
+sources = {p.relative_to(HERE).as_posix() for p in HERE.rglob("*")
+           if p.is_file() and p.suffix.lower() in {".png", ".svg", ".jpg", ".jpeg", ".webp"}}
+for label, names in [("index.json", referenced), ("SHA256SUMS", set(checksums))]:
+    if names != sources:
+        raise SystemExit(f"Source mismatch in {label}: {sorted(names ^ sources)}")
+
+for name in sorted(sources):
+    if hashlib.sha256((HERE / name).read_bytes()).hexdigest() != checksums[name]:
+        raise SystemExit(f"Changed original: {name}")
+print(f"Verified {len(subjects)} subjects and {len(sources)} original files.")
