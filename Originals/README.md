@@ -91,3 +91,11 @@ Both Polish priests have their own source pair, painted on the left and graphic 
 
 - [Jerzy Popiełuszko](Saints/popiel-pair.png)
 - [Michał Sopoćko](Saints/sopocko-pair.png)
+
+### Blessed figures
+
+Use the following pairs without halos for all four displays. The painted portrait is on the left and the graphic portrait on the right. Previous artwork stays in the archive for reference.
+
+- [Chiara Luce Badano](Saints/chiara-without-halo.png)
+- [Jerzy Popiełuszko](Saints/popiel-without-halo.png)
+- [Michał Sopoćko](Saints/sopocko-without-halo.png)
