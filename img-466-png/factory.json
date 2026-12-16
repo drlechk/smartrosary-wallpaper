@@ -4,13 +4,21 @@
     "jezus.png",
     "guadalupe.png",
     "czestochowa.png",
-    "medjugorje.png"
+    "medjugorje.png",
+    "joyful.png",
+    "luminous.png",
+    "sorrowful.png",
+    "glorious.png"
   ],
   "graphic": [
     "graphic/fatima.png",
     "graphic/jezus.png",
     "graphic/guadalupe.png",
     "graphic/czestochowa.png",
-    "graphic/medjugorje.png"
+    "graphic/medjugorje.png",
+    "graphic/joyful.png",
+    "graphic/luminous.png",
+    "graphic/sorrowful.png",
+    "graphic/glorious.png"
   ]
 }

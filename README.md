@@ -23,7 +23,7 @@ The current manifest groups presets by display size:
 - `368x448` for the ESP32-S3 Touch AMOLED 1.8 portrait target.
 - `448x368` for the ESP32-S3 Touch AMOLED 1.8 landscape target.
 
-Each `factory.json` lists the five painted USB defaults in `files` and the matching illustrations in `graphic`. All resolutions use the same order: Fátima, Divine Mercy, Guadalupe, Częstochowa and Medjugorje. The catalog pairs each painted ID with its `-graphic` variant. PMK Düsseldorf is a separate preset showing the complete Madonna and Child banner with the white eagle and flags. The circular backing and church outline are omitted.
+Each `factory.json` lists the painted USB defaults in `files` and the matching illustrations in `graphic`. Every size starts with Fátima, Divine Mercy, Guadalupe, Częstochowa and Medjugorje. The 240 px set ends there. The three AMOLED sets add Joyful, Luminous, Sorrowful and Glorious, in that order. This leaves one of ten slots free. The catalog pairs each painted ID with its `-graphic` variant. PMK Düsseldorf is a separate preset showing the complete Madonna and Child banner with the white eagle and flags. The circular backing and church outline are omitted.
 
 For updated artwork, use the first ten hexadecimal digits of the PNG SHA-256 digest as the v query parameter in the catalog URL. This refreshes previously cached presets in the companion app. Strip the query when checking local file paths. Keep plain filenames in factory.json.
 
