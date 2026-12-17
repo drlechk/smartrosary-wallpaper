@@ -325,3 +325,5 @@ The [three archangels](https://www.vaticannews.va/en/saints/09/29.html) are Mich
 All twenty decades are available in painted and graphic styles under Mysteries. The prefixes `joy`, `lum`, `sor` and `glo` identify the four sets. Numbers 1–5 follow the prayer order. These optional images are excluded from both factory packages. The four original group images remain available.
 
 The landing page selects three individual mysteries each time this group appears from painted 466 entries with a `hero` object. Each provides a full-resolution square WebP for the circular frame. Set `hero.mysterySet` to `joyful`, `luminous`, `sorrowful` or `glorious` for the star, chalice, cross or crown. Each language in `hero.reflections` has three strings for the opening, italic emphasis and short meditation. Keep `hero.text` as a fallback for older clients. Gallery titles stay in `names`. The device crops leave room for the prayer text and the central cross.
+
+The Other category offers Spiritual Adoption, Prayer for an Unborn Child and the Living Rosary in painted and graphic styles. They are optional gallery images.

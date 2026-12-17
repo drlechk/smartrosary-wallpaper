@@ -150,6 +150,18 @@
         "pt": "Paróquia",
         "it": "Parrocchia"
       }
+    },
+    {
+      "id": "other",
+      "names": {
+        "en": "Other",
+        "de": "Sonstige",
+        "pl": "Inne",
+        "fr": "Autres",
+        "es": "Otros",
+        "pt": "Outros",
+        "it": "Altro"
+      }
     }
   ]
 }

@@ -5,6 +5,10 @@
   "adalbert": [
     "Saints/adalbert-jadwiga-stanislaus.png"
   ],
+  "adopcja": [
+    "Other/adopcja.png",
+    "Other/adopcja-graphic.png"
+  ],
   "akita": [
     "Mixed/frassati-akita-sheshan.png",
     "Mary/Round/akita.png"
@@ -192,6 +196,10 @@
   ],
   "dulce": [
     "Saints/hurtado-andes-dulce.png"
+  ],
+  "dziecko": [
+    "Other/dziecko.png",
+    "Other/dziecko-graphic.png"
   ],
   "eccehomo": [
     "Jesus/gethsemane-eccehomo-cross.png",
@@ -915,5 +923,9 @@
   "zeitoun": [
     "Mary/nazareth-carmel-zeitoun.png",
     "Mary/Round/zeitoun.png"
+  ],
+  "zywy": [
+    "Other/zywy.png",
+    "Other/zywy-graphic.png"
   ]
 }

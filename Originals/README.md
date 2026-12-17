@@ -140,3 +140,5 @@ These paired originals extend the foreground for the landing page. The filename 
 - [glo5 (left), lum5 (right)](Mysteries/Round/glo5-lum5.png)
 - [lum4 (left), joy5 (right)](Mysteries/Round/lum4-joy5.png)
 - [sor5 (left), lum1 (right)](Mysteries/Round/sor5-lum1.png)
+
+[Other](Other/) contains six full-resolution originals. Each painted image has a corresponding source ending in `-graphic.png`.
