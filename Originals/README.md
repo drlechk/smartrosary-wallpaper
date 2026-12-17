@@ -119,6 +119,7 @@ The [Patrons](Patrons/) and [Angels](Angels/) masters each contain three painted
 - [lum4-pair](Mysteries/lum4-pair.png)
 - [lum5-pair](Mysteries/lum5-pair.png)
 - [sor1-pair](Mysteries/sor1-pair.png)
+- [sor2-v2-pair](Mysteries/sor2-v2-pair.png)
 - [sor2-pair](Mysteries/sor2-pair.png)
 - [sor3-pair](Mysteries/sor3-pair.png)
 - [sor4-pair](Mysteries/sor4-pair.png)
