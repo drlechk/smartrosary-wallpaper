@@ -285,7 +285,7 @@ The [Dicastery for the Causes of Saints](https://www.causesanti.va/it/search-sai
 
 ## Landing page slideshow
 
-The published gallery manifest also supplies the header. Add a normal wallpaper entry to reach the next page load after the GitHub cache refreshes. The landing page groups Jesus, Mary (including `pmkdus`) saints (including apostles and martyrs) and individual mysteries. It shows the painted version once per subject, or the graphic version if it is the only one available. The four sets of mysteries and unrelated community logos stay in the gallery.
+The published gallery manifest also supplies the header. Add a normal wallpaper entry to reach the next page load after the GitHub cache refreshes. The landing page groups Jesus, Mary (including `pmkdus`) saints (including apostles and martyrs) and individual mysteries. Each Marian or mystery group shows three distinct subjects. Each Jesus group shows one. A subject uses the painted version when available, otherwise the graphic version. The four sets of mysteries and unrelated community logos stay in the gallery.
 
 Put optional `hero` metadata on the painted **466** row only. The other sizes and firmware packages need no copies. Each `text` language has an array containing the emphasized heading and a short original prayer. An optional third value of `","` joins the heading to the opening. Use de, pl, en, fr, es and pt. Keep local grammatical forms, especially Polish. The site falls back to the localized catalog name and a category prayer for missing translations.
 
