@@ -49,7 +49,7 @@ Credit **SmartRosary and its contributors**. Noncommercial forks and changes are
 
 See [Originals](Originals/README.md) for the full-resolution sheets and checksums. The catalog includes an explicit `category` for every wallpaper from [categories.json](categories.json). Optional fields include a short `name` and language-specific `names` fields. Saint names include the localized title. The original `label` remains available to older clients.
 
-Each display catalog includes painted and graphic versions of 55 Marian sites, 25 images of Jesus including Divine Mercy, four mystery groups, 102 saints and three beatified people. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The modern portraits include St. Carlo Acutis, St. John Paul II, St. Faustina Kowalska, St. Bernadette Soubirous, St. Thérèse of Lisieux, St. John Bosco, St. Padre Pio, St. Teresa of Calcutta and St. Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The original Marian collection includes Fátima, Guadalupe, Częstochowa, Međugorje, Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
+Each display catalog includes painted and graphic versions of 55 Marian sites, 25 images of Jesus including Divine Mercy, four mystery groups, 103 saints and three beatified people. The group IDs are `joyful`, `luminous`, `sorrowful` and `glorious`. The modern portraits include St. Carlo Acutis, St. John Paul II, St. Faustina Kowalska, St. Bernadette Soubirous, St. Thérèse of Lisieux, St. John Bosco, St. Padre Pio, St. Teresa of Calcutta and St. Maximilian Kolbe. Both Kolbe portraits are available. The ID `kolbe` keeps the original friar portrait. The additional `kolbe41` image shows him in prisoner clothing at Auschwitz I. The [Auschwitz-Birkenau State Museum](https://www.auschwitz.org/en/museum/news/64th-anniversary-of-the-death-of-st-maksymilian-kolbe-in-auschwitz%2C425.html) records his prisoner number as 16670. The suffix `-graphic` identifies the graphic variant. The original Marian collection includes Fátima, Guadalupe, Częstochowa, Međugorje, Neviges, Gietrzwałd, La Salette and Lourdes. These optional shrines and saints do not change the model-specific Quick Start sets. The 466-pixel directory retains the two historic filename aliases for older clients.
 
 
 ### Marian sites around the world
@@ -168,10 +168,11 @@ The Apostles filter also shows these saints under Saints. Peter and Paul retain 
 
 ### Earlier saints
 
-The gallery also includes 15 earlier saints. Each has a painted and a graphic version for each of the four displays. These optional portraits are available through the gallery. Quick Start keeps the same images.
+The gallery also includes 16 earlier saints. Each has a painted and a graphic version for each of the four displays. These optional portraits are available through the gallery. Quick Start keeps the same images.
 
 | ID | Saint | Polish name |
 | --- | --- | --- |
+| `dismas` | [St. Dismas, the Good Thief](https://www.vaticannews.va/it/santo-del-giorno/03/25.html) | św. Dyzma, Dobry Łotr |
 | `joseph` | St. Joseph of Nazareth | św. Józef z Nazaretu |
 | `peter` | St. Peter the Apostle | św. Piotr Apostoł |
 | `paul` | St. Paul the Apostle | św. Paweł Apostoł |
