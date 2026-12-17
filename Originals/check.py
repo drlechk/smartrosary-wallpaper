@@ -58,6 +58,13 @@ for row in catalog["466"]:
         assert isinstance(parts, list) and len(parts) in (2, 3), (row["id"], lang)
         assert all(isinstance(s, str) and s.strip() for s in parts)
         assert len(parts) == 2 or parts[2] == ","
+    if "reflections" in meta:
+        assert row["category"] == "mysteries"
+        assert meta["mysterySet"] in {"joyful", "luminous", "sorrowful", "glorious"}
+        assert set(meta["reflections"]) == {"de", "pl", "en", "fr", "es", "pt"}
+        for lang, parts in meta["reflections"].items():
+            assert isinstance(parts, list) and len(parts) == 3, (row["id"], lang)
+            assert all(isinstance(s, str) and s.strip() for s in parts)
     if "country" in meta:
         assert re.fullmatch("[A-Z]{2}", meta["country"])
     if "image" in meta:
