@@ -6,6 +6,8 @@ When adding a motif, save the original artwork here at its original resolution b
 
 For Fátima, Guadalupe, Częstochowa, Međugorje, Neviges, Gietrzwałd, La Salette, Lourdes and Divine Mercy, use the new paired masters listed first in the index. The left square is painted and the right square is graphic. The original, uncropped square is also suitable for the circular Marian pictures on the landing page. Earlier sources remain archived below.
 
+For the arched Divine Mercy header, use the [dedicated 4:3 painting](Jesus/jezus-hero.png). Export the full composition to [hero/jezus.webp](../hero/jezus.webp) at 1080 × 810 and update the image hash in the painted 466 entry. Keep the paired master for device wallpapers.
+
 The [round Marian paintings](Mary/Round/) supply the landing page header independently of the device exports. Use the first matching round original in the index. Keep earlier versions for reference. The latest four mystery pairs use the same painted-left layout. Each new apostle sheet has three painted portraits above the corresponding graphic portraits.
 
 These are the available source sheets at their generated resolution before cropping for the displays. On two-row sheets the painted illustrations are on top, the graphic illustrations below. The file names give the motif IDs from left to right. A wide sheet is an alternative landscape source. In the mixed Frassati sheet, use the separate Sheshan pair for the final wallpaper, painted on the left and graphic on the right.
