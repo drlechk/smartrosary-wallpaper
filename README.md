@@ -319,3 +319,9 @@ The gallery contains 18 national patronage scenes. Each is a separate subject wi
 | `patng` | Nigeria · Our Lady Queen of Nigeria | [Reference](https://lagosarchdiocese.org/thursday-october-1-2026-our-lady-queen-patroness-of-nigeria-solemnity/) |
 
 The [three archangels](https://www.vaticannews.va/en/saints/09/29.html) are Michael (`angelm`), Gabriel (`angelg`) and Raphael (`angelr`). The IDs `gabriel` and `raphael` remain reserved for the existing portraits of St. Gabriel of Our Lady of Sorrows and St. Raphael Kalinowski.
+
+### Individual mysteries
+
+All twenty decades are available in painted and graphic styles under Mysteries. The prefixes `joy`, `lum`, `sor` and `glo` identify the four sets. Numbers 1–5 follow the prayer order. These optional images are excluded from both factory packages. The four original group images remain available.
+
+The landing page selects three individual mysteries per visit from painted 466 entries with a `hero` object. Each provides a full-resolution WebP, localized emphasis and the name of the decade. The device crops leave room for the prayer text and the central cross.

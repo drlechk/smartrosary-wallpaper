@@ -265,6 +265,21 @@
     "Mary/neviges-gietrzwald-lasalette-lourdes.png",
     "Mary/Round/gietrzwald.png"
   ],
+  "glo1": [
+    "Mysteries/glo1-pair.png"
+  ],
+  "glo2": [
+    "Mysteries/glo2-pair.png"
+  ],
+  "glo3": [
+    "Mysteries/glo3-pair.png"
+  ],
+  "glo4": [
+    "Mysteries/glo4-pair.png"
+  ],
+  "glo5": [
+    "Mysteries/glo5-pair.png"
+  ],
   "glorious": [
     "Mysteries/glorious-v2-pair.png",
     "Mysteries/joyful-luminous-sorrowful-glorious-wide.png",
@@ -345,6 +360,21 @@
   ],
   "joseph": [
     "Saints/joseph-peter-paul.png"
+  ],
+  "joy1": [
+    "Mysteries/joy1-pair.png"
+  ],
+  "joy2": [
+    "Mysteries/joy2-pair.png"
+  ],
+  "joy3": [
+    "Mysteries/joy3-pair.png"
+  ],
+  "joy4": [
+    "Mysteries/joy4-pair.png"
+  ],
+  "joy5": [
+    "Mysteries/joy5-pair.png"
   ],
   "joyful": [
     "Mysteries/joyful-v2-pair.png",
@@ -503,6 +533,21 @@
   "lujan": [
     "Mary/aparecida-lujan-elcobre.png",
     "Mary/Round/lujan.png"
+  ],
+  "lum1": [
+    "Mysteries/lum1-pair.png"
+  ],
+  "lum2": [
+    "Mysteries/lum2-pair.png"
+  ],
+  "lum3": [
+    "Mysteries/lum3-pair.png"
+  ],
+  "lum4": [
+    "Mysteries/lum4-pair.png"
+  ],
+  "lum5": [
+    "Mysteries/lum5-pair.png"
   ],
   "luminous": [
     "Mysteries/luminous-v2-pair.png",
@@ -760,7 +805,23 @@
     "Saints/sopocko-without-halo.png",
     "Saints/sopocko-pair.png"
   ],
+  "sor1": [
+    "Mysteries/sor1-pair.png"
+  ],
+  "sor2": [
+    "Mysteries/sor2-pair.png"
+  ],
+  "sor3": [
+    "Mysteries/sor3-pair.png"
+  ],
+  "sor4": [
+    "Mysteries/sor4-pair.png"
+  ],
+  "sor5": [
+    "Mysteries/sor5-pair.png"
+  ],
   "sorrowful": [
+    "Mysteries/sorrowful-v3-pair.png",
     "Mysteries/sorrowful-v2-pair.png",
     "Mysteries/sorrowful-pair.png",
     "Mysteries/joyful-luminous-sorrowful-glorious-wide.png",
