@@ -49,7 +49,8 @@
     "Saints/aquinas-dominic-albertus.png"
   ],
   "ascension": [
-    "Jesus/risen-ascension-bread.png"
+    "Jesus/risen-ascension-bread.png",
+    "Jesus/ascension-hero.png"
   ],
   "augustine": [
     "Saints/magdalene-augustine-nicholas.png"
@@ -65,7 +66,8 @@
     "Mary/Round/banneux.png"
   ],
   "baptism": [
-    "Jesus/nativity-carpenter-baptism.png"
+    "Jesus/nativity-carpenter-baptism.png",
+    "Jesus/baptism-hero.png"
   ],
   "barnabas": [
     "Saints/simon-matthias-barnabas.png"
@@ -93,7 +95,8 @@
     "Martyrs/hamel-bashir-bhatti.png"
   ],
   "blood": [
-    "Jesus/sacred-blood-holyname.png"
+    "Jesus/sacred-blood-holyname.png",
+    "Jesus/blood-hero.png"
   ],
   "bobola": [
     "Saints/rita-bobola-kinga.png"
@@ -105,7 +108,8 @@
     "Saints/foucauld-brandsma-mandic.png"
   ],
   "bread": [
-    "Jesus/risen-ascension-bread.png"
+    "Jesus/risen-ascension-bread.png",
+    "Jesus/bread-hero.png"
   ],
   "cabrini": [
     "Saints/neumann-cabrini-seton.png"
@@ -115,7 +119,8 @@
     "Mary/Round/carmel.png"
   ],
   "carpenter": [
-    "Jesus/nativity-carpenter-baptism.png"
+    "Jesus/nativity-carpenter-baptism.png",
+    "Jesus/carpenter-hero.png"
   ],
   "cartago": [
     "Mary/cartago-quebec-champion.png"
@@ -151,7 +156,8 @@
     "Saints/piusx-claret-pallotti.png"
   ],
   "comfort": [
-    "Jesus/comfort-well-pantocrat.png"
+    "Jesus/comfort-well-pantocrat.png",
+    "Jesus/comfort-hero.png"
   ],
   "copacabana": [
     "Mary/chiquin-lajas-copacabana.png"
@@ -164,7 +170,8 @@
   ],
   "cross": [
     "Jesus/cross-pair.png",
-    "Jesus/gethsemane-eccehomo-cross.png"
+    "Jesus/gethsemane-eccehomo-cross.png",
+    "Jesus/cross-hero.png"
   ],
   "czestochowa": [
     "Mary/Round/czestochowa-v2.png",
@@ -183,7 +190,8 @@
     "Saints/hurtado-andes-dulce.png"
   ],
   "eccehomo": [
-    "Jesus/gethsemane-eccehomo-cross.png"
+    "Jesus/gethsemane-eccehomo-cross.png",
+    "Jesus/eccehomo-hero.png"
   ],
   "einsiedeln": [
     "Mary/mariazell-einsiedeln-altoet.png"
@@ -199,7 +207,8 @@
     "Saints/jacinta-francisco-escriva.png"
   ],
   "eucharist": [
-    "Jesus/priest-eucharist-vine.png"
+    "Jesus/priest-eucharist-vine.png",
+    "Jesus/eucharist-hero.png"
   ],
   "euphrasia": [
     "Saints/alphonsa-thresia-euphrasia.png"
@@ -239,7 +248,8 @@
     "Saints/vianney-gemma-gabriel.png"
   ],
   "gethsemane": [
-    "Jesus/gethsemane-eccehomo-cross.png"
+    "Jesus/gethsemane-eccehomo-cross.png",
+    "Jesus/gethsemane-hero.png"
   ],
   "gianna": [
     "Saints/chiara-gianna-joselito.png"
@@ -280,7 +290,8 @@
     "Mary/Round/harissa.png"
   ],
   "healer": [
-    "Jesus/light-teacher-healer.png"
+    "Jesus/light-teacher-healer.png",
+    "Jesus/healer-hero.png"
   ],
   "hernandez": [
     "Saints/toribio-magallanes-hernandez.png"
@@ -289,7 +300,8 @@
     "Saints/hildegard-joan-ignatius.png"
   ],
   "holyname": [
-    "Jesus/sacred-blood-holyname.png"
+    "Jesus/sacred-blood-holyname.png",
+    "Jesus/holyname-hero.png"
   ],
   "hurtado": [
     "Saints/hurtado-andes-dulce.png"
@@ -349,7 +361,8 @@
     "Mary/Round/kibeho.png"
   ],
   "king": [
-    "Jesus/king-peace-shepherd.png"
+    "Jesus/king-peace-shepherd.png",
+    "Jesus/king-hero.png"
   ],
   "kinga": [
     "Saints/rita-bobola-kinga.png"
@@ -466,7 +479,8 @@
     "Mary/knock-montserrat-lichen.png"
   ],
   "light": [
-    "Jesus/light-teacher-healer.png"
+    "Jesus/light-teacher-healer.png",
+    "Jesus/light-hero.png"
   ],
   "longo": [
     "Saints/peterrot-longo-maloyan.png"
@@ -548,7 +562,8 @@
     "Saints/orione-guanella-moscati.png"
   ],
   "nativity": [
-    "Jesus/nativity-carpenter-baptism.png"
+    "Jesus/nativity-carpenter-baptism.png",
+    "Jesus/nativity-hero.png"
   ],
   "nazareth": [
     "Mary/nazareth-carmel-zeitoun.png",
@@ -574,7 +589,8 @@
     "Saints/piusx-claret-pallotti.png"
   ],
   "pantocrat": [
-    "Jesus/comfort-well-pantocrat.png"
+    "Jesus/comfort-well-pantocrat.png",
+    "Jesus/pantocrat-hero.png"
   ],
   "paris": [
     "Mary/paris-lepuy-rocamadour.png",
@@ -641,7 +657,8 @@
     "Saints/john23-paul6-romero.png"
   ],
   "peace": [
-    "Jesus/king-peace-shepherd.png"
+    "Jesus/king-peace-shepherd.png",
+    "Jesus/peace-hero.png"
   ],
   "pelczar": [
     "Saints/urszula-pelczar-gorazd.png"
@@ -683,7 +700,8 @@
     "Saints/bakhita-lwanga-porres.png"
   ],
   "priest": [
-    "Jesus/priest-eucharist-vine.png"
+    "Jesus/priest-eucharist-vine.png",
+    "Jesus/priest-hero.png"
   ],
   "quebec": [
     "Mary/cartago-quebec-champion.png",
@@ -693,7 +711,8 @@
     "Saints/stein-chmiel-raphael.png"
   ],
   "risen": [
-    "Jesus/risen-ascension-bread.png"
+    "Jesus/risen-ascension-bread.png",
+    "Jesus/risen-hero.png"
   ],
   "rita": [
     "Saints/rita-bobola-kinga.png"
@@ -706,7 +725,8 @@
     "Saints/john23-paul6-romero.png"
   ],
   "sacred": [
-    "Jesus/sacred-blood-holyname.png"
+    "Jesus/sacred-blood-holyname.png",
+    "Jesus/sacred-hero.png"
   ],
   "santoro": [
     "Martyrs/leonella-ganni-santoro.png"
@@ -718,7 +738,8 @@
     "Saints/neumann-cabrini-seton.png"
   ],
   "shepherd": [
-    "Jesus/king-peace-shepherd.png"
+    "Jesus/king-peace-shepherd.png",
+    "Jesus/shepherd-hero.png"
   ],
   "sheshan": [
     "Mary/sheshan.png",
@@ -759,7 +780,8 @@
     "Mary/Round/syracuse.png"
   ],
   "teacher": [
-    "Jesus/light-teacher-healer.png"
+    "Jesus/light-teacher-healer.png",
+    "Jesus/teacher-hero.png"
   ],
   "teresa": [
     "Saints/pio-teresa-kolbe.png"
@@ -793,14 +815,16 @@
     "Mary/vilnius-siluva-mariabist.png"
   ],
   "vine": [
-    "Jesus/priest-eucharist-vine.png"
+    "Jesus/priest-eucharist-vine.png",
+    "Jesus/vine-hero.png"
   ],
   "walsingham": [
     "Mary/walsingham-sydney-zaragoza.png",
     "Mary/Round/walsingham.png"
   ],
   "well": [
-    "Jesus/comfort-well-pantocrat.png"
+    "Jesus/comfort-well-pantocrat.png",
+    "Jesus/well-hero.png"
   ],
   "yama": [
     "Mary/yama-kiwamir-meryemana.png"
