@@ -4,6 +4,8 @@ Wallpaper image source repository for SmartRosary device and app surfaces. It st
 
 <a href="https://buymeacoffee.com/drlechk"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" width="180"></a>
 
+See the [artwork and prompting guide](STYLE_GUIDE.md) before contributing a wallpaper.
+
 ## What is in this repository
 
 - `manifest.json` - top-level preset manifest grouped by display size.
@@ -327,3 +329,7 @@ All twenty decades are available in painted and graphic styles under Mysteries. 
 The landing page selects three individual mysteries each time this group appears from painted 466 entries with a `hero` object. Each provides a full-resolution square WebP for the circular frame. Set `hero.mysterySet` to `joyful`, `luminous`, `sorrowful` or `glorious` for the star, chalice, cross or crown. Each language in `hero.reflections` has three strings for the opening, italic emphasis and short meditation. Keep `hero.text` as a fallback for older clients. Gallery titles stay in `names`. The device crops leave room for the prayer text and the central cross.
 
 The Other category offers Spiritual Adoption, Prayer for an Unborn Child and the Living Rosary in painted and graphic styles. They are optional gallery images.
+
+### The 21 martyrs of Libya
+
+The optional group image `libya` and its graphic companion depict [the 21 martyrs](https://www.vaticannews.va/en/vatican-city/news/2024-02/vatican-coptic-martyrs-feast-first-ecumenical-prayer.html) in prayer. The clouds hold a symbolic view of their [memorial church in al-Our, Egypt](https://en.wataninet.com/coptic-affairs-coptic-affairs/coptic-affairs/inside-and-outside-egypt-commemorating-the-21/48180/). The 21 individual portraits remain available.
