@@ -129,3 +129,14 @@ The [Patrons](Patrons/) and [Angels](Angels/) masters each contain three painted
 - [glo3-pair](Mysteries/glo3-pair.png)
 - [glo4-pair](Mysteries/glo4-pair.png)
 - [glo5-pair](Mysteries/glo5-pair.png)
+
+### Round mystery artwork
+
+These paired originals extend the foreground for the landing page. The filename gives the left and right IDs. Only the listed panels are used. Device exports still use the original painted and graphic masters.
+
+- [sor1 (right)](Mysteries/Round/lum4-sor1.png)
+- [glo1 (right)](Mysteries/Round/sor5-glo1.png)
+- [glo2 (left), glo4 (right)](Mysteries/Round/glo2-glo4.png)
+- [glo5 (left), lum5 (right)](Mysteries/Round/glo5-lum5.png)
+- [lum4 (left), joy5 (right)](Mysteries/Round/lum4-joy5.png)
+- [sor5 (left), lum1 (right)](Mysteries/Round/sor5-lum1.png)
