@@ -285,7 +285,7 @@ The [Dicastery for the Causes of Saints](https://www.causesanti.va/it/search-sai
 
 ## Landing page slideshow
 
-The published gallery manifest also supplies the header. Add a normal wallpaper entry to reach the next page load after the GitHub cache refreshes. The landing page groups Jesus, Mary (including `pmkdus`) and saints (including apostles and martyrs). It shows the painted version once per subject, or the graphic version if it is the only one available. Mysteries and unrelated community logos stay in the gallery.
+The published gallery manifest also supplies the header. Add a normal wallpaper entry to reach the next page load after the GitHub cache refreshes. The landing page groups Jesus, Mary (including `pmkdus`) saints (including apostles and martyrs) and individual mysteries. It shows the painted version once per subject, or the graphic version if it is the only one available. The four sets of mysteries and unrelated community logos stay in the gallery.
 
 Put optional `hero` metadata on the painted **466** row only. The other sizes and firmware packages need no copies. Each `text` language has an array containing the emphasized heading and a short original prayer. An optional third value of `","` joins the heading to the opening. Use de, pl, en, fr, es and pt. Keep local grammatical forms, especially Polish. The site falls back to the localized catalog name and a category prayer for missing translations.
 
@@ -324,4 +324,4 @@ The [three archangels](https://www.vaticannews.va/en/saints/09/29.html) are Mich
 
 All twenty decades are available in painted and graphic styles under Mysteries. The prefixes `joy`, `lum`, `sor` and `glo` identify the four sets. Numbers 1–5 follow the prayer order. These optional images are excluded from both factory packages. The four original group images remain available.
 
-The landing page selects three individual mysteries per visit from painted 466 entries with a `hero` object. Each provides a full-resolution WebP, localized emphasis and the name of the decade. The device crops leave room for the prayer text and the central cross.
+The landing page selects three individual mysteries each time this group appears from painted 466 entries with a `hero` object. Each provides a full-resolution WebP, localized emphasis and the name of the decade. The device crops leave room for the prayer text and the central cross.
