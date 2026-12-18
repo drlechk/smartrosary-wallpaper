@@ -275,7 +275,7 @@ The USB gallery loads both manifests and the selected device images directly fro
 
 ## Martyrs
 
-The [Martyrs category](categories.json) includes earlier portraits through the shared category index. New pairs depict Stephen, Lawrence, Cecilia, Jacques Hamel, Akash Bashir, Shahbaz Bhatti, Leonella Sgorbati, Ragheed Ganni, Andrea Santoro and the [21 martyrs of Libya](https://press.vatican.va/content/francesco/en/speeches/2023/may/documents/20230511-patriarca-tawadrosii.html). Search by name or by 2015 to find the Libyan group. The category commemorates their witness and does not imply a particular stage of canonization.
+The [Martyrs category](categories.json) includes earlier portraits through the shared category index. New pairs depict Stephen, Lawrence, Cecilia, Jacques Hamel, Akash Bashir, Shahbaz Bhatti, Leonella Sgorbati, Ragheed Ganni, Andrea Santoro and the [21 martyrs of Libya](https://press.vatican.va/content/francesco/en/speeches/2023/may/documents/20230511-patriarca-tawadrosii.html). Search by name or by 2015 to find the 21 individual portraits. The category commemorates their witness and does not imply a particular stage of canonization.
 
 Missing a saint? [Suggest a wallpaper in a public GitHub issue](https://github.com/drlechk/smartrosary-wallpaper/issues/new?title=Wallpaper%20request%3A%20). Please include the name and any identifying attributes, without personal prayer requests.
 
@@ -329,7 +329,3 @@ All twenty decades are available in painted and graphic styles under Mysteries. 
 The landing page selects three individual mysteries each time this group appears from painted 466 entries with a `hero` object. Each provides a full-resolution square WebP for the circular frame. Set `hero.mysterySet` to `joyful`, `luminous`, `sorrowful` or `glorious` for the star, chalice, cross or crown. Each language in `hero.reflections` has three strings for the opening, italic emphasis and short meditation. Keep `hero.text` as a fallback for older clients. Gallery titles stay in `names`. The device crops leave room for the prayer text and the central cross.
 
 The Other category offers Spiritual Adoption, Prayer for an Unborn Child and the Living Rosary in painted and graphic styles. They are optional gallery images.
-
-### The 21 martyrs of Libya
-
-The optional group image `libya` and its graphic companion depict [the 21 martyrs](https://www.vaticannews.va/en/vatican-city/news/2024-02/vatican-coptic-martyrs-feast-first-ecumenical-prayer.html) in prayer. The clouds hold a symbolic view of their [memorial church in al-Our, Egypt](https://en.wataninet.com/coptic-affairs-coptic-affairs/coptic-affairs/inside-and-outside-egypt-commemorating-the-21/48180/). The 21 individual portraits remain available.
